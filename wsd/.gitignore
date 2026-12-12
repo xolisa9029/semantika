@@ -1,3 +1,2 @@
-wsd/model/*.pt
-wsd/model/*.safetensors
+wsd/model/
 __pycache__/
