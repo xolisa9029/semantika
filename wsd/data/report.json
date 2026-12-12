@@ -1,0 +1,23 @@
+{
+ "raw_rows": 45229,
+ "after_dropna": 45227,
+ "dropped_exact_duplicates": 14061,
+ "dropped_conflicting_labels": 438,
+ "dropped_rare_sense_rows": 33,
+ "dropped_single_sense_word_rows": 597,
+ "target_not_found_in_context": 1690,
+ "final_rows": 30098,
+ "words": 293,
+ "senses": 617,
+ "split_sizes": {
+  "train": 24037,
+  "test": 3038,
+  "val": 3023
+ },
+ "senses_per_word": {
+  "2": 266,
+  "3": 23,
+  "4": 4
+ },
+ "majority_baseline_acc": 0.5500329163923634
+}

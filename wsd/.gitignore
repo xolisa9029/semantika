@@ -1,0 +1,3 @@
+wsd/model/*.pt
+wsd/model/*.safetensors
+__pycache__/
