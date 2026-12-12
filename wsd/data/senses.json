@@ -113,13 +113,13 @@
  "akademik": [
   {
    "id": "akademik#0",
-   "pos": "ot",
-   "gloss": "Fanlar akademiyasining haqiqiy a’zosi; biror akademiyaning a’zo-ligiga saylangan olim, adib, rassom, haykaltarosh va sh.k.ning unvoni."
+   "pos": "sifat",
+   "gloss": "Akademiyaning ilmiy muassasasi yoki oliy hamda o‘rta maxsus o‘quv yurtiga oid tushunchalarga aloqadorlikni (taallukdilikni) bildiradi"
   },
   {
    "id": "akademik#1",
-   "pos": "sifat",
-   "gloss": "Akademiyaning ilmiy muassasasi yoki oliy hamda o‘rta maxsus o‘quv yurtiga oid tushunchalarga aloqadorlikni (taallukdilikni) bildiradi"
+   "pos": "ot",
+   "gloss": "Fanlar akademiyasining haqiqiy a’zosi; biror akademiyaning a’zo-ligiga saylangan olim, adib, rassom, haykaltarosh va sh.k.ning unvoni."
   }
  ],
  "akkord": [
@@ -173,13 +173,13 @@
  "aralash": [
   {
    "id": "aralash#0",
-   "pos": "fe'l",
-   "gloss": "Bir-biriga qo‘shilib, qorishiq holat hosil qilmoq, qotishmoq."
+   "pos": "sifat",
+   "gloss": "Turli narsalardan, odamlardan tarkib topgan, qorishiq."
   },
   {
    "id": "aralash#1",
-   "pos": "sifat",
-   "gloss": "Turli narsalardan, odamlardan tarkib topgan, qorishiq."
+   "pos": "fe'l",
+   "gloss": "Bir-biriga qo‘shilib, qorishiq holat hosil qilmoq, qotishmoq."
   }
  ],
  "ari": [
@@ -257,13 +257,13 @@
  "aya": [
   {
    "id": "aya#0",
-   "pos": "fe'l",
-   "gloss": "Avaylamoq, ehtiyot qilmoq."
+   "pos": "ot",
+   "gloss": "Farzandni dunyoga keltirgan ayol, ona."
   },
   {
    "id": "aya#1",
-   "pos": "ot",
-   "gloss": "Farzandni dunyoga keltirgan ayol, ona."
+   "pos": "fe'l",
+   "gloss": "Avaylamoq, ehtiyot qilmoq."
   }
  ],
  "aymoq": [
@@ -410,12 +410,12 @@
   {
    "id": "birlik#1",
    "pos": "ot",
-   "gloss": "1.Bir turdagi miqdorlarni o‘zaro baholash uchun qabul qilingan o‘lchov. 2. Til qurilishiga, nutqqa xos asosiy hodisalar"
+   "gloss": "Hamjihatlik. Birlashish, ittifoq, hamjihatlik"
   },
   {
    "id": "birlik#2",
    "pos": "ot",
-   "gloss": "Hamjihatlik. Birlashish, ittifoq, hamjihatlik"
+   "gloss": "1.Bir turdagi miqdorlarni o‘zaro baholash uchun qabul qilingan o‘lchov. 2. Til qurilishiga, nutqqa xos asosiy hodisalar"
   }
  ],
  "bitishmoq": [
@@ -1122,12 +1122,12 @@
   {
    "id": "gaz#0",
    "pos": "ot",
-   "gloss": "Sathni o‘lchash uchun ishlatiladigan tugunli ip. Eskirgan. Metrdan kichikroq (taxminan 91,5 smga teng) uzunlik o‘lchovi"
+   "gloss": "XVII asrda golland olimi Van-Gel'mont tomonidan taqdim etilgan, taxminan yunoncha xaos so‘zi asosida yuzaga kelgan sun'iy so‘z. 1. Zarralari bir-biri bilan zich bog‘lanmagan, tarqaluvchan, turgan joyini bir tekisda to‘ldirib turadigan juda yengil modda, jism. 2. Gazsimon yonilg‘ilarning umumlashtiruvchi nomi"
   },
   {
    "id": "gaz#1",
    "pos": "ot",
-   "gloss": "XVII asrda golland olimi Van-Gel'mont tomonidan taqdim etilgan, taxminan yunoncha xaos so‘zi asosida yuzaga kelgan sun'iy so‘z. 1. Zarralari bir-biri bilan zich bog‘lanmagan, tarqaluvchan, turgan joyini bir tekisda to‘ldirib turadigan juda yengil modda, jism. 2. Gazsimon yonilg‘ilarning umumlashtiruvchi nomi"
+   "gloss": "Sathni o‘lchash uchun ishlatiladigan tugunli ip. Eskirgan. Metrdan kichikroq (taxminan 91,5 smga teng) uzunlik o‘lchovi"
   },
   {
    "id": "gaz#2",
@@ -1394,12 +1394,12 @@
   {
    "id": "kadr#0",
    "pos": "ot",
-   "gloss": "Kinoplyonka yoki fotoplyonkadagi ayrim surat (lavha)."
+   "gloss": "Biror tashkilot yoki muassasaning uzoq muddat ishlab kelayotgan tajribali xodimi, umuman barcha xodimlari"
   },
   {
    "id": "kadr#1",
    "pos": "ot",
-   "gloss": "Biror tashkilot yoki muassasaning uzoq muddat ishlab kelayotgan tajribali xodimi, umuman barcha xodimlari"
+   "gloss": "Kinoplyonka yoki fotoplyonkadagi ayrim surat (lavha)."
   }
  ],
  "kamar": [
@@ -1429,13 +1429,13 @@
  "kasal": [
   {
    "id": "kasal#0",
-   "pos": "ot",
-   "gloss": "Xastalik. 2. Xasta kishi, betob kishi"
+   "pos": "sifat",
+   "gloss": "Nosog‘lom, xasta, betob."
   },
   {
    "id": "kasal#1",
-   "pos": "sifat",
-   "gloss": "Nosog‘lom, xasta, betob."
+   "pos": "ot",
+   "gloss": "Xastalik. 2. Xasta kishi, betob kishi"
   }
  ],
  "kasr": [
@@ -1453,13 +1453,13 @@
  "katolik": [
   {
    "id": "katolik#0",
-   "pos": "ot",
-   "gloss": "Katolitsizm mazhabida-gi, katolitsizmga e’tiqod qiluvchi kishi."
+   "pos": "sifat",
+   "gloss": "Katolitsizmga oid; ka-tolitsizm mazhabidagi"
   },
   {
    "id": "katolik#1",
-   "pos": "sifat",
-   "gloss": "Katolitsizmga oid; ka-tolitsizm mazhabidagi"
+   "pos": "ot",
+   "gloss": "Katolitsizm mazhabida-gi, katolitsizmga e’tiqod qiluvchi kishi."
   }
  ],
  "kindik": [
@@ -1716,12 +1716,12 @@
   {
    "id": "modda#0",
    "pos": "ot",
-   "gloss": "Tekstning numerlangan har bir mustaqil qismi"
+   "gloss": "Jism, materiya. Jismlarni tashkil qiluvchi narsa."
   },
   {
    "id": "modda#1",
    "pos": "ot",
-   "gloss": "Jism, materiya. Jismlarni tashkil qiluvchi narsa."
+   "gloss": "Tekstning numerlangan har bir mustaqil qismi"
   }
  ],
  "mumiyo": [
@@ -1978,12 +1978,12 @@
   {
    "id": "oy#0",
    "pos": "ot",
-   "gloss": "Yerning tabiiy yo‘ldoshi, tunda quysh nurini yerga aks ettirib turuvchi planeta."
+   "gloss": "vaqt o‘lchovi. O‘rta hisobda 30 kunlik muddat, yilning o‘n ikkidan bir qismi."
   },
   {
    "id": "oy#1",
    "pos": "ot",
-   "gloss": "vaqt o‘lchovi. O‘rta hisobda 30 kunlik muddat, yilning o‘n ikkidan bir qismi."
+   "gloss": "Yerning tabiiy yo‘ldoshi, tunda quysh nurini yerga aks ettirib turuvchi planeta."
   }
  ],
  "oyoq": [
@@ -2102,13 +2102,13 @@
  "passiv": [
   {
    "id": "passiv#0",
-   "pos": "ot",
-   "gloss": "buxgalteriya termini. 1 Korxona va tashkilotlarning barcha qarzlari va majburiyatlari. 2 Buxgalteriya balansining o'ng tomoni: korxona va tshkilotlarning mansubligi va maqsadiga ko'ra guruhlangan mablag'larining (o'z zaxiralari, boshqa muassasalardan olingan qarzlar) hosil bo'lish manbalarini ifodalaydi; zid. aktiv I."
+   "pos": "sifat",
+   "gloss": "Atrofdagi narsa va hodisalarga, kishilarga nisbatan befarq, loqayd qaraydigan; g'ayratsiz, faoliyatsiz, shijoatsiz; zid. aktiv II, faol."
   },
   {
    "id": "passiv#1",
-   "pos": "sifat",
-   "gloss": "Atrofdagi narsa va hodisalarga, kishilarga nisbatan befarq, loqayd qaraydigan; g'ayratsiz, faoliyatsiz, shijoatsiz; zid. aktiv II, faol."
+   "pos": "ot",
+   "gloss": "buxgalteriya termini. 1 Korxona va tashkilotlarning barcha qarzlari va majburiyatlari. 2 Buxgalteriya balansining o'ng tomoni: korxona va tshkilotlarning mansubligi va maqsadiga ko'ra guruhlangan mablag'larining (o'z zaxiralari, boshqa muassasalardan olingan qarzlar) hosil bo'lish manbalarini ifodalaydi; zid. aktiv I."
   }
  ],
  "paxmoq": [
@@ -2156,12 +2156,12 @@
   {
    "id": "pora#0",
    "pos": "ot",
-   "gloss": "Parcha, bo‘lak, burda."
+   "gloss": "Pul. O‘z manfaatiga xizmat qildirish maqsadida g‘ayri qonuniy yo‘l bilan beriladigan pul yoki buyum, rishvat"
   },
   {
    "id": "pora#1",
    "pos": "ot",
-   "gloss": "Pul. O‘z manfaatiga xizmat qildirish maqsadida g‘ayri qonuniy yo‘l bilan beriladigan pul yoki buyum, rishvat"
+   "gloss": "Parcha, bo‘lak, burda."
   }
  ],
  "potensial": [
@@ -2903,12 +2903,12 @@
   {
    "id": "sinf#0",
    "pos": "ot",
-   "gloss": "Xil, tur, turkum, guruh. Ishlab chiqarish vositalariga munosabatining va boshqa manfaatlarining bir xilligi asosida tarixan tashkil topgan ijtimoiy guruh."
+   "gloss": "1. O‘quv yili davomida bir xil programma bo‘yicha ta'lim oladigan o‘quvchilar guruhi. 2. Maktab o‘quvchilari ta'lim oladigan xona"
   },
   {
    "id": "sinf#1",
    "pos": "ot",
-   "gloss": "1. O‘quv yili davomida bir xil programma bo‘yicha ta'lim oladigan o‘quvchilar guruhi. 2. Maktab o‘quvchilari ta'lim oladigan xona"
+   "gloss": "Xil, tur, turkum, guruh. Ishlab chiqarish vositalariga munosabatining va boshqa manfaatlarining bir xilligi asosida tarixan tashkil topgan ijtimoiy guruh."
   }
  ],
  "sirka": [
@@ -3159,13 +3159,13 @@
  "to'la": [
   {
    "id": "to'la#0",
-   "pos": "fe'l",
-   "gloss": "Nimaningdir evaziga pul bermoq"
+   "pos": "sifat",
+   "gloss": "Ichini, sathini batamom egallagan semiz"
   },
   {
    "id": "to'la#1",
-   "pos": "sifat",
-   "gloss": "Ichini, sathini batamom egallagan semiz"
+   "pos": "fe'l",
+   "gloss": "Nimaningdir evaziga pul bermoq"
   }
  ],
  "to'r": [
@@ -3261,12 +3261,12 @@
   {
    "id": "tovon#0",
    "pos": "ot",
-   "gloss": "Oyoq tagining orqa qismi."
+   "gloss": "Evaziga beriladigan narsa"
   },
   {
    "id": "tovon#1",
    "pos": "ot",
-   "gloss": "Evaziga beriladigan narsa"
+   "gloss": "Oyoq tagining orqa qismi."
   }
  ],
  "tropik": [
@@ -3608,13 +3608,13 @@
  "yor": [
   {
    "id": "yor#0",
-   "pos": "fe'l",
-   "gloss": "Qismlarga ajratmoq"
+   "pos": "ot",
+   "gloss": "Mahbuba, ma’shuqa"
   },
   {
    "id": "yor#1",
-   "pos": "ot",
-   "gloss": "Mahbuba, ma’shuqa"
+   "pos": "fe'l",
+   "gloss": "Qismlarga ajratmoq"
   }
  ],
  "yoy": [

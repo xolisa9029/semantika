@@ -93,6 +93,8 @@ def main():
     df = df.dropna(subset=["words", "context", "senses", "pos"]).copy()
     rep["after_dropna"] = len(df)
 
+    # manba: "asl" = qo'lda belgilangan; boshqalar (avto-tekshirilgan, qo'lda-LLM) faqat train'ga tushadi
+    df["auto"] = (df["manba"].fillna("asl") != "asl") if "manba" in df.columns else False
     df["word"] = df["words"].map(lambda x: norm_apos(clean_text(x)).lower())
     df["context"] = df["context"].map(clean_text)
     df["pos"] = df["pos"].map(norm_pos)
@@ -147,8 +149,8 @@ def main():
 
     # 7) stratifikatsiyalangan split: har bir ma'no bo'yicha 80/10/10
     rnd = random.Random(a.seed)
-    split = {}
-    for sid_, g in df.groupby("sense_id"):
+    split = {i: "train" for i in df.index[df["auto"]]}
+    for sid_, g in df[~df["auto"]].groupby("sense_id"):
         idx = list(g.index)
         rnd.shuffle(idx)
         n = len(idx)
@@ -159,9 +161,10 @@ def main():
             split[i] = "val"
         for i in idx[(2 * k if n >= 5 else k):]:
             split[i] = "train"
+    # faqat avto-qatorlardan iborat ma'nolar (qo'lda belgilangani yo'q) ham train'da qoladi
     df["split"] = df.index.map(split)
 
-    out = df[["word", "pos", "context", "sense_id", "sense", "split"]].reset_index(drop=True)
+    out = df[["word", "pos", "context", "sense_id", "sense", "split", "auto"]].reset_index(drop=True)
     import os
     os.makedirs(a.out, exist_ok=True)
     out.to_csv(f"{a.out}/wsd_clean.csv", index=False)
