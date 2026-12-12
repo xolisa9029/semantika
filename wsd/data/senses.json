@@ -1,0 +1,3709 @@
+{
+ "absolyut": [
+  {
+   "id": "absolyut#0",
+   "pos": "sifat",
+   "gloss": "Shak-shubhadan xoli; tamomila, butunlay"
+  },
+  {
+   "id": "absolyut#1",
+   "pos": "ot",
+   "gloss": "filosofiya termini. Borliqning doimiy, o‘zgarmas ilk asosi (ruh, g‘oya) – idealistik filosofiyada; xudo – ilohiyotda."
+  }
+ ],
+ "achchiq": [
+  {
+   "id": "achchiq#0",
+   "pos": "sifat",
+   "gloss": "Jahl, qahr, g‘azab, Qahr, jahl; zarda. Qiyinchilik, mashaqqat; g‘am-g‘us-sa, g‘am-hasrat; azob-uqubat."
+  },
+  {
+   "id": "achchiq#1",
+   "pos": "sifat",
+   "gloss": "1 Ta’mi og‘iz-tilni achitadigan, lovpllatadigan. Jahl, qahr, g‘azab, Qahr, jahl; zarda. Qiyinchilik, mashaqqat; g‘am-g‘us-sa, g‘am-hasrat; azob-uqubat. Nordon, tishni qamashtiradigan. Jahl, qahr, g‘azab Sezgi a’zolariga qattiq ta’sir qila-digan, o‘yuvchi. 4 Jazillatadigan, jonni achitadigan. Ta’mi og‘iz-tilni achitadigan, lovpllatadigan. Jahl, qahr, g‘azab, Qahr, jahl; zarda. Qiyinchilik, mashaqqat; g‘am-g‘us-sa, g‘am-hasrat; azob-uqubat. Nordon, tishni qamashtiradigan. Jahl, qahr, g‘azab Sezgi a’zolariga qattiq ta’sir qila-digan, o‘yuvchi. 4 Jazillatadigan, jonni achitadigan. Ta’mi og‘iz-tilni achitadigan, lovpllatadigan. Jahl, qahr, g‘azab, Qahr, jahl; zarda. Qiyinchilik, mashaqqat; g‘am-g‘us-sa, g‘am-hasrat; azob-uqubat. Nordon, tishni qamashtiradigan. Jahl, qahr, g‘azab Sezgi a’zolariga qattiq ta’sir qila-digan, o‘yuvchi. 4 Jazillatadigan, jonni achitadigan."
+  },
+  {
+   "id": "achchiq#2",
+   "pos": "ot",
+   "gloss": "Jahl, qahr, g‘azab"
+  }
+ ],
+ "adash": [
+  {
+   "id": "adash#0",
+   "pos": "ot",
+   "gloss": "Ismi boshqa biror kimsa bilan bir xil bo‘lgan odam, ismdosh. 2. Shunday kishilarning bir biriga murojaatida qo‘llanadi"
+  },
+  {
+   "id": "adash#1",
+   "pos": "ravish",
+   "gloss": "Adashgan, bir poyi alish"
+  },
+  {
+   "id": "adash#2",
+   "pos": "fe'l",
+   "gloss": "Adashgan, bir poyi alish (almash)"
+  },
+  {
+   "id": "adash#3",
+   "pos": "ravish",
+   "gloss": "Ismi boshqa biror kimsa bilan bir xil bo‘lgan odam, ismdosh. ."
+  }
+ ],
+ "adekvat": [
+  {
+   "id": "adekvat#0",
+   "pos": "sifat",
+   "gloss": "Har jihatdan mos, teng keladigan; o‘xshash, muvofiq"
+  },
+  {
+   "id": "adekvat#1",
+   "pos": "ot",
+   "gloss": "Bilish nazariyasida narsa va hodisalarning xossalari va aloqalarini ularning ob’ektiv mazmuniga to‘g‘ri keladigan, aniq va mos qilib bilib olish."
+  }
+ ],
+ "afg'on": [
+  {
+   "id": "afg'on#0",
+   "pos": "ot",
+   "gloss": "Millat nomi"
+  },
+  {
+   "id": "afg'on#1",
+   "pos": "ot",
+   "gloss": "Oh-voh, nola"
+  }
+ ],
+ "afkor": [
+  {
+   "id": "afkor#0",
+   "pos": "sifat",
+   "gloss": "Afgor"
+  },
+  {
+   "id": "afkor#1",
+   "pos": "ot",
+   "gloss": "Afkori omma. Butun omma."
+  }
+ ],
+ "agent": [
+  {
+   "id": "agent#0",
+   "pos": "ot",
+   "gloss": "Biror muassasa yoki kishi topshirig‘i (vakolati) bilan ish olib boruvchi shaxs, vakil. 2. Biror davlat razvedkasining maxfiy xodimi, shpion, diversant."
+  },
+  {
+   "id": "agent#1",
+   "pos": "ot",
+   "gloss": "Ximiya termini. Biror voqea-hodisani ro‘yobga keltiruvchi sabab"
+  }
+ ],
+ "agnostik": [
+  {
+   "id": "agnostik#0",
+   "pos": "ot",
+   "gloss": "Agnostitsizm tarafdori"
+  },
+  {
+   "id": "agnostik#1",
+   "pos": "sifat",
+   "gloss": "Agnostitsizmga asoslangan."
+  }
+ ],
+ "akademik": [
+  {
+   "id": "akademik#0",
+   "pos": "sifat",
+   "gloss": "Akademiyaning ilmiy muassasasi yoki oliy hamda o‘rta maxsus o‘quv yurtiga oid tushunchalarga aloqadorlikni (taallukdilikni) bildiradi"
+  },
+  {
+   "id": "akademik#1",
+   "pos": "ot",
+   "gloss": "Fanlar akademiyasining haqiqiy a’zosi; biror akademiyaning a’zo-ligiga saylangan olim, adib, rassom, haykaltarosh va sh.k.ning unvoni."
+  }
+ ],
+ "akkord": [
+  {
+   "id": "akkord#0",
+   "pos": "ot",
+   "gloss": "1 Musiqada turli balandlikdagi uch va undan ortiq tovushlarning qo‘shilib, yaxlit holda yangrashi. 2. Cholg‘u asboblari torlarining o‘zaro hamohangligi."
+  },
+  {
+   "id": "akkord#1",
+   "pos": "sifat",
+   "gloss": "Shartnoma asosida bajariladigan; ishbay."
+  }
+ ],
+ "aksiya": [
+  {
+   "id": "aksiya#0",
+   "pos": "ot",
+   "gloss": "Aksiyadorlik jamiyati chiqargan qimmatbaho qog‘oz."
+  },
+  {
+   "id": "aksiya#1",
+   "pos": "ot",
+   "gloss": "Biror maqsadga erishish uchun qilinadigan sh, harakat."
+  }
+ ],
+ "alam": [
+  {
+   "id": "alam#0",
+   "pos": "ot",
+   "gloss": "Azob, iztirob, og‘riq."
+  },
+  {
+   "id": "alam#1",
+   "pos": "ot",
+   "gloss": "eskirgan. Avliyo, sig‘inish lozim kishi ko‘milgan yerga tug‘ sifatida bog‘lanadigan latta (odatda rangli bo‘ladi)"
+  }
+ ],
+ "alif": [
+  {
+   "id": "alif#0",
+   "pos": "ot",
+   "gloss": "Arab alfavitidagi birinchi harfning nomi."
+  },
+  {
+   "id": "alif#1",
+   "pos": "ot",
+   "gloss": "Kuydirilgan zig‘ir, nasha moyi (moyli bo‘yoqlar tayyorlashda ishlatiladi)"
+  }
+ ],
+ "antifashist": [
+  {
+   "id": "antifashist#0",
+   "pos": "ot",
+   "gloss": "ijtimoiy-siyosiy termin. Fashizmga qarshi kishi, fashizmga qarshi kurash qatnashchisi."
+  },
+  {
+   "id": "antifashist#1",
+   "pos": "sifat",
+   "gloss": "Fashizmga qarshi kurashuvchi"
+  }
+ ],
+ "aralash": [
+  {
+   "id": "aralash#0",
+   "pos": "sifat",
+   "gloss": "Turli narsalardan, odamlardan tarkib topgan, qorishiq."
+  },
+  {
+   "id": "aralash#1",
+   "pos": "fe'l",
+   "gloss": "Bir-biriga qo‘shilib, qorishiq holat hosil qilmoq, qotishmoq."
+  }
+ ],
+ "ari": [
+  {
+   "id": "ari#0",
+   "pos": "ot",
+   "gloss": "Parda qanotli chaqadigan hasharot."
+  },
+  {
+   "id": "ari#1",
+   "pos": "fe'l",
+   "gloss": "Yo‘qolmoq, tugamoq, ketmoq."
+  }
+ ],
+ "asar": [
+  {
+   "id": "asar#0",
+   "pos": "ot",
+   "gloss": "eskirgan. Iz, ta'sir"
+  },
+  {
+   "id": "asar#1",
+   "pos": "ot",
+   "gloss": "Estetik, aqliy ijod mahsuli"
+  }
+ ],
+ "asorat": [
+  {
+   "id": "asorat#0",
+   "pos": "ot",
+   "gloss": "Tutqunlik, qullik, erksizlik holati"
+  },
+  {
+   "id": "asorat#1",
+   "pos": "ot",
+   "gloss": "Bo‘lib o‘tganning qoldig‘i, izlari"
+  }
+ ],
+ "asr": [
+  {
+   "id": "asr#0",
+   "pos": "ot",
+   "gloss": "Yuz yillik. Davr"
+  },
+  {
+   "id": "asr#1",
+   "pos": "ot",
+   "gloss": "Oqshom. Diniy; eskirgan"
+  }
+ ],
+ "atala": [
+  {
+   "id": "atala#0",
+   "pos": "fe'l",
+   "gloss": "Suyuq massani cho‘mich bilan to‘lg‘azmoq, qorishtirmoq."
+  },
+  {
+   "id": "atala#1",
+   "pos": "ot",
+   "gloss": "Unni yog‘da qovurib, suv bilan qaynatib tayyorlanadigan suyuq yengil hazm ovqat."
+  }
+ ],
+ "axir": [
+  {
+   "id": "axir#0",
+   "pos": "yuklama",
+   "gloss": "Ma’noni kuchaytiradi, ta’-kidlaydi"
+  },
+  {
+   "id": "axir#1",
+   "pos": "ravish",
+   "gloss": "So‘ng, pirovard. Oxiri, pirovardida, nihoyat."
+  }
+ ],
+ "aya": [
+  {
+   "id": "aya#0",
+   "pos": "ot",
+   "gloss": "Farzandni dunyoga keltirgan ayol, ona."
+  },
+  {
+   "id": "aya#1",
+   "pos": "fe'l",
+   "gloss": "Avaylamoq, ehtiyot qilmoq."
+  }
+ ],
+ "aymoq": [
+  {
+   "id": "aymoq#0",
+   "pos": "fe'l",
+   "gloss": "esk. Aytmoq, demoq"
+  },
+  {
+   "id": "aymoq#1",
+   "pos": "ot",
+   "gloss": "Mo‘g‘ul va turkiy xalqlar qadimiy urug‘larining parchalanishidan kelib chiqqan turli tarmoqdagi o‘zaro qon-qardosh oilalar birlashmasi, ittifoqi"
+  }
+ ],
+ "azot": [
+  {
+   "id": "azot#0",
+   "pos": "ot",
+   "gloss": "Mendelev davriy sistemasining V guruhiga mansub, rangsiz va hidsiz kimyoviy element, o‘simliklar oziqlanishida muhim ahamiyatga ega."
+  },
+  {
+   "id": "azot#1",
+   "pos": "ravish",
+   "gloss": "Azot ko‘tarmoq. Dast ko‘tarmoq, tik ko‘tarmoq"
+  }
+ ],
+ "bahr": [
+  {
+   "id": "bahr#0",
+   "pos": "ot",
+   "gloss": "eskirgan. Dengiz, daryo"
+  },
+  {
+   "id": "bahr#1",
+   "pos": "ot",
+   "gloss": "Vazn, o‘lchov"
+  },
+  {
+   "id": "bahr#2",
+   "pos": "ot",
+   "gloss": "Ulush, naf, manfaat"
+  },
+  {
+   "id": "bahr#3",
+   "pos": "ot",
+   "gloss": "Qiziqish, havas, huzur-halovat"
+  }
+ ],
+ "balli": [
+  {
+   "id": "balli#0",
+   "pos": "sifat",
+   "gloss": "1 Mu-ayyan ball kuchiga ega bo‘lgan. 2 Raqamlar sistemasi bilan ifodalan-gan."
+  },
+  {
+   "id": "balli#1",
+   "pos": "undov so'z",
+   "gloss": "1 Ma’qullash, tasdiqlash, maqtov, tahsin ma’nolarini ifodalaydi. 2 Cho‘zib talaffuz qilinganida, noro-zilik, kesatiq ma’nolarini ifodalaydi."
+  }
+ ],
+ "baqa": [
+  {
+   "id": "baqa#0",
+   "pos": "ot",
+   "gloss": "Tegirmon toshi o‘qining ustki uchi, shu uchni ushlab turadigan taxtalar (bir-biriga ko‘ndalang mixlanadi)."
+  },
+  {
+   "id": "baqa#1",
+   "pos": "ot",
+   "gloss": "Qurbaqa (ham suvda, ham quruqlikda yashovchi hayvon)."
+  }
+ ],
+ "bargak": [
+  {
+   "id": "bargak#0",
+   "pos": "ot",
+   "gloss": "Yaproqcha."
+  },
+  {
+   "id": "bargak#1",
+   "pos": "ot",
+   "gloss": "Ikkiga yorib, danagi olib quritilgan o‘rik"
+  },
+  {
+   "id": "bargak#2",
+   "pos": "ot",
+   "gloss": "eskirgan. Ayollarning yupqa plastinka shaklida oltin yoki kumushdan yasalgan, peshanaga tqailadigan bezak buyumi"
+  }
+ ],
+ "bas": [
+  {
+   "id": "bas#0",
+   "pos": "undov so'z",
+   "gloss": "Boshqa kerak emas, shu bilan yetar; to‘xtat."
+  },
+  {
+   "id": "bas#1",
+   "pos": "ot",
+   "gloss": "Garov bog‘lashmoq, garov o‘ynamoq."
+  }
+ ],
+ "bel": [
+  {
+   "id": "bel#0",
+   "pos": "ot",
+   "gloss": "O‘rta"
+  },
+  {
+   "id": "bel#1",
+   "pos": "ot",
+   "gloss": "Kurakning kichik turi (temirdan yasalib, tepib yer kavlanadi; ba'zi yerlarda tepki deyiladi, belkurak deb ham yuritiladi)"
+  }
+ ],
+ "bez": [
+  {
+   "id": "bez#0",
+   "pos": "ot",
+   "gloss": "1.Tirik mavjudotning yashashi uchun zarur bo‘lgan moddalar ishlab chiqaradigan ko‘p hujayrali a’zo. 2 .Shu a’zoning yallig‘lanish natija-sida shishgan, do‘mboqchaga aylangan holati. .4 ko‘chma Emchak, sut bezlari."
+  },
+  {
+   "id": "bez#1",
+   "pos": "sifat",
+   "gloss": "3 ko‘chma s.t. Gap ta’sir qilmaydigan; bezbet, surbet"
+  }
+ ],
+ "bijirlamoq": [
+  {
+   "id": "bijirlamoq#0",
+   "pos": "fe'l",
+   "gloss": "Bijg‘ib, g‘ujg‘on o‘ynab, qaynab yotmoq; bijg‘imoq (qurt-qumursqa, mayda jonivorlar haqida)."
+  },
+  {
+   "id": "bijirlamoq#1",
+   "pos": "fe'l",
+   "gloss": "Hech kimga ran bermay tez-tez, labi labiga tegmay gapirmoq; gapdonlik, maxmadonalik qilmoq."
+  }
+ ],
+ "birlik": [
+  {
+   "id": "birlik#0",
+   "pos": "ot",
+   "gloss": "Ikkidan kichik butun son. 1. O‘ngacha bo‘lgan butun son. 2. Grammatik ko‘plikning aksi"
+  },
+  {
+   "id": "birlik#1",
+   "pos": "ot",
+   "gloss": "1.Bir turdagi miqdorlarni o‘zaro baholash uchun qabul qilingan o‘lchov. 2. Til qurilishiga, nutqqa xos asosiy hodisalar"
+  },
+  {
+   "id": "birlik#2",
+   "pos": "ot",
+   "gloss": "Hamjihatlik. Birlashish, ittifoq, hamjihatlik"
+  }
+ ],
+ "bitishmoq": [
+  {
+   "id": "bitishmoq#0",
+   "pos": "fe'l",
+   "gloss": "gapiraverib charchatmoq, jonga tegmoq."
+  },
+  {
+   "id": "bitishmoq#1",
+   "pos": "fe'l",
+   "gloss": "Quloqni bitirmoq 1) quloqni kar, ba-tang qilmoq."
+  }
+ ],
+ "bitmoq": [
+  {
+   "id": "bitmoq#0",
+   "pos": "fe'l",
+   "gloss": "1 O‘sib-unmoq; yetishmoq. 2 Et unib, birikib tuzalmoq, to‘lish-moq yoki bekilmoq."
+  },
+  {
+   "id": "bitmoq#1",
+   "pos": "fe'l",
+   "gloss": "Barham topmoq, yo‘q bo‘lmoq, yo‘qol-moq; bartaraf bo‘lmoq, tugamoq"
+  }
+ ],
+ "biy": [
+  {
+   "id": "biy#0",
+   "pos": "ot",
+   "gloss": "zoologiya termini. Zaharli o‘rgumchak"
+  },
+  {
+   "id": "biy#1",
+   "pos": "ot",
+   "gloss": "eskirgan. Urug‘-qabila boshlig‘i"
+  }
+ ],
+ "blok": [
+  {
+   "id": "blok#0",
+   "pos": "ot",
+   "gloss": "1 Ayrim davlatlar, partiyalar, tashkilotlar yoki kishilar guruhining biror umumiy maqsad yo‘lida birgalikda harakat qilish uchun doimiy yoki vaqtinchalik tuzilgan tti-foqi; koalitsiya."
+  },
+  {
+   "id": "blok#1",
+   "pos": "ot",
+   "gloss": "4 tex. Mexanizm, nshoot va sh. k. ning bir necha bir xil qismlarini o‘ziga birik-tirgan yirik qismi. Biror narsaning bir o‘rami."
+  }
+ ],
+ "bo'g'ma": [
+  {
+   "id": "bo'g'ma#0",
+   "pos": "sifat",
+   "gloss": "Bo‘g‘ib qo‘yiladigan yoki bo‘g‘ib, burib qo‘yilgan, burmali."
+  },
+  {
+   "id": "bo'g'ma#1",
+   "pos": "ot",
+   "gloss": "Tomoqning yallig‘lanishi va nafas yo‘lining torayishi natijasida nafas olishning qiyinlashuvi, xirillab yo‘talish bilan kechadigan yuqumli kasallik"
+  }
+ ],
+ "bo'ka": [
+  {
+   "id": "bo'ka#0",
+   "pos": "ot",
+   "gloss": "Baquvvat, kuchli. Antilopaning bir turi"
+  },
+  {
+   "id": "bo'ka#1",
+   "pos": "ot",
+   "gloss": "Qo‘rqinchli hasharot. So‘na"
+  }
+ ],
+ "bo'linmoq": [
+  {
+   "id": "bo'linmoq#0",
+   "pos": "fe'l",
+   "gloss": "fl. majh. va o‘zl. n."
+  },
+  {
+   "id": "bo'linmoq#1",
+   "pos": "fe'l",
+   "gloss": "Bo‘lmoq I fl. majh. n."
+  }
+ ],
+ "bo'y": [
+  {
+   "id": "bo'y#0",
+   "pos": "ot",
+   "gloss": "Hid, is"
+  },
+  {
+   "id": "bo'y#1",
+   "pos": "ot",
+   "gloss": "Uzunlik o‘lchovi."
+  }
+ ],
+ "bo'zchi": [
+  {
+   "id": "bo'zchi#0",
+   "pos": "ot",
+   "gloss": "eskirgan. Bo‘z to‘quvchi kosib"
+  },
+  {
+   "id": "bo'zchi#1",
+   "pos": "ot",
+   "gloss": "o‘simlik nomi. Zubturush, bargizub"
+  }
+ ],
+ "bod": [
+  {
+   "id": "bod#0",
+   "pos": "ot",
+   "gloss": "Shish. Mushaklarning zirqirab og‘rish kasalligi"
+  },
+  {
+   "id": "bod#1",
+   "pos": "ot",
+   "gloss": "eskirgan. Shamol, yel"
+  }
+ ],
+ "bog'": [
+  {
+   "id": "bog'#0",
+   "pos": "ot",
+   "gloss": "Uzum (tok), mevali daraxt ko‘p ekilgan yer uchastkasi"
+  },
+  {
+   "id": "bog'#1",
+   "pos": "ot",
+   "gloss": "Bog‘ I - Biror narsaning to‘dalab bog‘langan holati"
+  }
+ ],
+ "borlamoq": [
+  {
+   "id": "borlamoq#0",
+   "pos": "fe'l",
+   "gloss": "Po‘lat yoki boshqa metall-dan tayyorlangan buyumlar sirtini borga to‘yintirmoq."
+  },
+  {
+   "id": "borlamoq#1",
+   "pos": "fe'l",
+   "gloss": "Xabar olmoq, hol-ahvol so‘ramoq"
+  }
+ ],
+ "boshliq": [
+  {
+   "id": "boshliq#0",
+   "pos": "ot",
+   "gloss": "Bosh bo‘luvchi, rahbar, ishboshi"
+  },
+  {
+   "id": "boshliq#1",
+   "pos": "ot",
+   "gloss": "kosibchilik termini. Oyoq kiyimining taglikka birlashtiriluvchi qismi"
+  }
+ ],
+ "bosiriq": [
+  {
+   "id": "bosiriq#0",
+   "pos": "ot",
+   "gloss": "Bosinqirash holati, uyquda alg‘oq-dalg‘oq tushlar ko‘rib qiynalish"
+  },
+  {
+   "id": "bosiriq#1",
+   "pos": "ot",
+   "gloss": "Issiq, sovuqdan, pashshadan saqlash uchun ot ustiga yopiladigan kigiz yopiq"
+  }
+ ],
+ "boz": [
+  {
+   "id": "boz#0",
+   "pos": "ravish",
+   "gloss": "Yana, tag‘in; buning ustiga."
+  },
+  {
+   "id": "boz#1",
+   "pos": "ot",
+   "gloss": "Lochin, qirg‘iy"
+  },
+  {
+   "id": "boz#2",
+   "pos": "ravish",
+   "gloss": "esk. kt. Yana, tag‘in; buning ustiga."
+  },
+  {
+   "id": "boz#3",
+   "pos": "sifat",
+   "gloss": "Lochin, qarchig‘ay"
+  }
+ ],
+ "bronlamoq": [
+  {
+   "id": "bronlamoq#0",
+   "pos": "fe'l",
+   "gloss": "Biror kimsa yoki narsa uchun atab, band qilib qo‘ymoq."
+  },
+  {
+   "id": "bronlamoq#1",
+   "pos": "fe'l",
+   "gloss": "Bron, zirh bilan qop-lamoq, zirhlamoq."
+  }
+ ],
+ "bug'lanmoq": [
+  {
+   "id": "bug'lanmoq#0",
+   "pos": "fe'l",
+   "gloss": "1 Bug‘ chiqarmoq. 2 Bug‘ga aylanmoq 3 Bug‘ bilan qoplanmoq, bug‘ga to‘lmoq, bug‘ bosmoq."
+  },
+  {
+   "id": "bug'lanmoq#1",
+   "pos": "fe'l",
+   "gloss": "Bug‘lamoq fl. majh. n. ."
+  }
+ ],
+ "bulduruq": [
+  {
+   "id": "bulduruq#0",
+   "pos": "ot",
+   "gloss": "Qora qorinli qushcha., qorabovur"
+  },
+  {
+   "id": "bulduruq#1",
+   "pos": "ot",
+   "gloss": "1. Qor tugmachalari (zarralari, uchqunlari). 2. Qirov"
+  }
+ ],
+ "burch": [
+  {
+   "id": "burch#0",
+   "pos": "ot",
+   "gloss": "Ko‘tarinki. O‘tash lozim bo‘lgan vazifa"
+  },
+  {
+   "id": "burch#1",
+   "pos": "ot",
+   "gloss": "Qayir. Biror narsaning ikki tomoni birlashadigan joy, muyulish"
+  }
+ ],
+ "but": [
+  {
+   "id": "but#0",
+   "pos": "sifat",
+   "gloss": "1 To‘liq, hech qanday kamchiligi yo‘q; bekamu ko‘st; yetarli; ta’min etilgan. 2 Sinmagan, butun, shikastlanmagan, sog‘."
+  },
+  {
+   "id": "but#1",
+   "pos": "ot",
+   "gloss": "din. 1 ayn. sanam. 2. s. t. Xoch (krest) shaklidagi narsa; xoch, salib."
+  },
+  {
+   "id": "but#2",
+   "pos": "ot",
+   "gloss": "Ikki oyoq orasi; chot."
+  }
+ ],
+ "buyoq": [
+  {
+   "id": "buyoq#0",
+   "pos": "ravish",
+   "gloss": "(to‘g‘risi bu yoq.) q. yoq."
+  },
+  {
+   "id": "buyoq#1",
+   "pos": "ko'makchi",
+   "gloss": "Buyon. beri: boshlab."
+  }
+ ],
+ "buyur": [
+  {
+   "id": "buyur#0",
+   "pos": "ot",
+   "gloss": "Biqin otga nisbatan"
+  },
+  {
+   "id": "buyur#1",
+   "pos": "fe'l",
+   "gloss": "Buyruq bermoq, amr qilmoq"
+  }
+ ],
+ "chag'ir": [
+  {
+   "id": "chag'ir#0",
+   "pos": "ot",
+   "gloss": "ayn. chaqir."
+  },
+  {
+   "id": "chag'ir#1",
+   "pos": "ot",
+   "gloss": "esk. ayn. chog‘ir."
+  },
+  {
+   "id": "chag'ir#2",
+   "pos": "ot",
+   "gloss": "Ola-bula, kulrang."
+  }
+ ],
+ "chakka": [
+  {
+   "id": "chakka#0",
+   "pos": "ot",
+   "gloss": "Bosh suyagining quloq ustidan peshanagacha bo‘lgan qismi."
+  },
+  {
+   "id": "chakka#1",
+   "pos": "ot",
+   "gloss": "so‘zlash. Qatiqni xaltaga solib, suvini sizdirib tayyorlangan mahsulot, suzma"
+  },
+  {
+   "id": "chakka#2",
+   "pos": "ot",
+   "gloss": "Tomchilamoq. Shipdan sizib tomadigan suv."
+  }
+ ],
+ "chakmoq": [
+  {
+   "id": "chakmoq#0",
+   "pos": "ot",
+   "gloss": "Chekish"
+  },
+  {
+   "id": "chakmoq#1",
+   "pos": "fe'l",
+   "gloss": "Chakichlamoq: temirga urmoq, uchqun chiqarish"
+  }
+ ],
+ "chalg'i": [
+  {
+   "id": "chalg'i#0",
+   "pos": "ot",
+   "gloss": "Uzun dastali katta o‘roq"
+  },
+  {
+   "id": "chalg'i#1",
+   "pos": "fe'l",
+   "gloss": "Asosiy ish, mavzudan bir necha marta bir oz chetga chiqmoq"
+  }
+ ],
+ "chang": [
+  {
+   "id": "chang#0",
+   "pos": "ot",
+   "gloss": "To‘zon, gard, g‘ubor, tuproqning juda mayda kukuni."
+  },
+  {
+   "id": "chang#1",
+   "pos": "ot",
+   "gloss": "1. To‘rt burchak yassi quti shaklidagi, sim torlar tortilgan, qo‘sh cho‘p bilan chalinadigan muzika asbobi. 2. Lavba qo‘yib, po‘lat tilini barmoq bilan tebratib chalinadigan muzika asbobi."
+  },
+  {
+   "id": "chang#2",
+   "pos": "ot",
+   "gloss": "Qush oyog‘ining tirnoqli uch qismi."
+  }
+ ],
+ "changal": [
+  {
+   "id": "changal#0",
+   "pos": "ot",
+   "gloss": "Qush oyog‘ining tirnoqli barmoqlari."
+  },
+  {
+   "id": "changal#1",
+   "pos": "ot",
+   "gloss": "Tikanli buta"
+  }
+ ],
+ "chaqa": [
+  {
+   "id": "chaqa#0",
+   "pos": "ot",
+   "gloss": "Go‘dak, juda yosh bola."
+  },
+  {
+   "id": "chaqa#1",
+   "pos": "ot",
+   "gloss": "Misdan tayyorlanadigan mayda pul (bir, ikki, uch, besh tiyinlik pullar)."
+  },
+  {
+   "id": "chaqa#2",
+   "pos": "ot",
+   "gloss": "1. Ishqalanish, urilish natijasida hosil bo‘ladigan kichik yara. 2. Qattiq jismga urilib, qayrilgan holat"
+  }
+ ],
+ "chaqmoq": [
+  {
+   "id": "chaqmoq#0",
+   "pos": "ot",
+   "gloss": "Atmosferada elektr zaryadlarining chaqnashi, chaqin."
+  },
+  {
+   "id": "chaqmoq#1",
+   "pos": "ot",
+   "gloss": "Chaqish (parchalash maqsadida urish) natijasida hosil bo‘ladigan bo‘lak"
+  }
+ ],
+ "chechak": [
+  {
+   "id": "chechak#0",
+   "pos": "ot",
+   "gloss": "Mayda qizil gul."
+  },
+  {
+   "id": "chechak#1",
+   "pos": "ot",
+   "gloss": "Badanga gul toshib, harorat ko‘tarilish bilan o‘tadigan og‘ir yuqumli kasallik."
+  }
+ ],
+ "chetan": [
+  {
+   "id": "chetan#0",
+   "pos": "ot",
+   "gloss": "Bir-biriga bog‘lamoq, birlashtirmoq, to‘qimoq. Novdalardan to‘qib tayyorlangan to‘siq."
+  },
+  {
+   "id": "chetan#1",
+   "pos": "ot",
+   "gloss": "Qizg‘ish rangli mevalari shoda-shoda joylashadigan daraxt"
+  }
+ ],
+ "cho'pchak": [
+  {
+   "id": "cho'pchak#0",
+   "pos": "ot",
+   "gloss": "Ertak."
+  },
+  {
+   "id": "cho'pchak#1",
+   "pos": "ot",
+   "gloss": "Quruq shox-shabba"
+  }
+ ],
+ "cho't": [
+  {
+   "id": "cho't#0",
+   "pos": "ot",
+   "gloss": "Arifmetik to‘rt amalni bajarishda ishlatiladigan qurol."
+  },
+  {
+   "id": "cho't#1",
+   "pos": "ot",
+   "gloss": "so‘zlash. Tesha"
+  }
+ ],
+ "dabba": [
+  {
+   "id": "dabba#0",
+   "pos": "sifat",
+   "gloss": "1. Shunday kasallikka chalingan, mubtalo bo‘lgan (odam yoki jonivor) 2. Sudralgan, yurishmay qolgan ish, kasod bo‘lgan mol; dangasa va ishyoqmas odam va sh. k. haqida."
+  },
+  {
+   "id": "dabba#1",
+   "pos": "ot",
+   "gloss": "Ichki a’zo-larning o‘zi joylashib turgan bo‘shliqdan shu bo‘shliqdevori orqali tashqariga turtib chiqishi yoki pastga — moyakdonga tushishidan iborat kasallik; churra."
+  }
+ ],
+ "daha": [
+  {
+   "id": "daha#0",
+   "pos": "ot",
+   "gloss": "eskirgan. Qishloq. Administrativ rayon"
+  },
+  {
+   "id": "daha#1",
+   "pos": "ot",
+   "gloss": "Dekada. O‘ntalik. O‘n kunga teng muddat, rivojlanish fazasi (ipak qurtiga nisbatan)"
+  }
+ ],
+ "dasta": [
+  {
+   "id": "dasta#0",
+   "pos": "ot",
+   "gloss": "1. Sop. 2. Tutqich"
+  },
+  {
+   "id": "dasta#1",
+   "pos": "ot",
+   "gloss": "Tutam, 'og‘lam, to‘da"
+  }
+ ],
+ "davlat": [
+  {
+   "id": "davlat#0",
+   "pos": "ot",
+   "gloss": "Mamlakatning mavjud tuzumini muhofaza qiluvchi siyosiy tashkilot, shunday tashkilotga ega mamlakat"
+  },
+  {
+   "id": "davlat#1",
+   "pos": "ot",
+   "gloss": "Hokimiyat. Boylik, mol-mulk, dunyo"
+  }
+ ],
+ "daydi": [
+  {
+   "id": "daydi#0",
+   "pos": "sifat",
+   "gloss": "Biror joyda qo‘nim topmaydigan, darbadar, qo‘nimsiz"
+  },
+  {
+   "id": "daydi#1",
+   "pos": "fe'l",
+   "gloss": "Bir joyda qo‘nim topmay, darbadar kezib, ko‘chib yurmoq"
+  }
+ ],
+ "devon": [
+  {
+   "id": "devon#0",
+   "pos": "ot",
+   "gloss": "eski. Xon (amir) saroyi qoshidagi mahkama, shu mahkama ahli"
+  },
+  {
+   "id": "devon#1",
+   "pos": "ot",
+   "gloss": "eskirgan. Yumshoq so‘ri. Divan (bu so‘z shu shaklida rus tilidan yangidan o‘zlashgan)"
+  },
+  {
+   "id": "devon#2",
+   "pos": "ot",
+   "gloss": "To‘plam, majmua. Qofiyaning alifbo tartibi asosida tuzilgan she'rlar to‘plami"
+  }
+ ],
+ "do'l": [
+  {
+   "id": "do'l#0",
+   "pos": "ot",
+   "gloss": "Tegirmonda don solinadigan konussimon taxta idish"
+  },
+  {
+   "id": "do'l#1",
+   "pos": "ot",
+   "gloss": "Zo‘ldircha shaklida yog‘adigan muz"
+  }
+ ],
+ "doira": [
+  {
+   "id": "doira#0",
+   "pos": "ot",
+   "gloss": "Dumaloq gardishga tarang qilib charm qoplab tayyorlangan cholg‘u asbobi, childirma"
+  },
+  {
+   "id": "doira#1",
+   "pos": "ot",
+   "gloss": "Aylana. 1. Matematika termini. Markazidan bir xil uzoqlikdagi nuqtalarni birlashtiruvchi dumaloq chiziq. 2. Biror aylanma chek, maydonning ichkarisi. 3. Chegara, ramka. 4. Biror jihatdan o‘zaro bog‘lanishda bo‘lgan kishilar guruhi"
+  }
+ ],
+ "dovul": [
+  {
+   "id": "dovul#0",
+   "pos": "ot",
+   "gloss": "Kuchli bo‘ron"
+  },
+  {
+   "id": "dovul#1",
+   "pos": "ot",
+   "gloss": "Nog‘oraga o‘xshab zarb bilan tovush chiqariladigan asbob, shu asbobning tovushi. Qorovullikda, ovda, harbiy safarda ishlatiladigan, zarb bilan tovush chiqariladigan asbob"
+  }
+ ],
+ "dunyo": [
+  {
+   "id": "dunyo#0",
+   "pos": "ot",
+   "gloss": "1. Olam, koinot. 2. Yer yuzi, jahon. 3. Diniy. Hayotning ikki ko‘rinishidan biri"
+  },
+  {
+   "id": "dunyo#1",
+   "pos": "ot",
+   "gloss": "Boylik, mol-mulk, davlat"
+  }
+ ],
+ "efir": [
+  {
+   "id": "efir#0",
+   "pos": "ot",
+   "gloss": "ximiya termini. Spirt yoki fenol tarkibidagi suvni ajratib olgach hosil bo‘ladigan rangsiz, uchuvchan o‘tkir hidli suyuqlik (medisina va parfyumeriyada foydalaniladi)."
+  },
+  {
+   "id": "efir#1",
+   "pos": "ot",
+   "gloss": "Qadimgi yunon mifologiyasida havoning eng yuqori shaffof qatlami (olov, yer, havodan tashqari, koinotni qoplab turuvchi beshinchi element – o‘ta nozik materiya)."
+  }
+ ],
+ "elchilik": [
+  {
+   "id": "elchilik#0",
+   "pos": "ot",
+   "gloss": "Xalqchilik, ko‘pchilikka qarab ish tutish."
+  },
+  {
+   "id": "elchilik#1",
+   "pos": "ot",
+   "gloss": "Elchi bo‘lib xizmat qilish"
+  }
+ ],
+ "em": [
+  {
+   "id": "em#0",
+   "pos": "ot",
+   "gloss": "Davo"
+  },
+  {
+   "id": "em#1",
+   "pos": "fe'l",
+   "gloss": "Ona sutini so‘rib yutmoq"
+  }
+ ],
+ "erish": [
+  {
+   "id": "erish#0",
+   "pos": "sifat",
+   "gloss": "Nojo‘ya, to‘g‘ri kelmaydigan, yarashmaydigan"
+  },
+  {
+   "id": "erish#1",
+   "pos": "fe'l",
+   "gloss": "Muvaffaq bo‘lmoq, qo‘lga kiritmoq, qozonmoq, tishmoq"
+  }
+ ],
+ "es": [
+  {
+   "id": "es#0",
+   "pos": "ot",
+   "gloss": "Xotira"
+  },
+  {
+   "id": "es#1",
+   "pos": "fe'l",
+   "gloss": "Kichik tezlik bilan bir nuqtadan boshqa bir nuqtaga yo‘nalmoq, oqim hosil qilmoq"
+  }
+ ],
+ "et": [
+  {
+   "id": "et#0",
+   "pos": "fe'l",
+   "gloss": "Qil, ayla"
+  },
+  {
+   "id": "et#1",
+   "pos": "ot",
+   "gloss": "Go‘sht"
+  }
+ ],
+ "farq": [
+  {
+   "id": "farq#0",
+   "pos": "ot",
+   "gloss": "Tafovut, turlichalik. Bir-biridan o‘zgachalik, har biridagi o‘ziga xoslik."
+  },
+  {
+   "id": "farq#1",
+   "pos": "ot",
+   "gloss": "Ajratish, ayirish. Sochlarni peshanadan orqa tomongacha to‘g‘ri ikkiga ajratib tarash, shunda hosil bo‘ladigan yo‘l."
+  }
+ ],
+ "fe'l": [
+  {
+   "id": "fe'l#0",
+   "pos": "ot",
+   "gloss": "Harakat. Xulq-atvor, xarakter."
+  },
+  {
+   "id": "fe'l#1",
+   "pos": "ot",
+   "gloss": "grammatika termini. Harakat-holat ma'nosini anglatuvchi so‘zlar turkumi"
+  }
+ ],
+ "ferma": [
+  {
+   "id": "ferma#0",
+   "pos": "ot",
+   "gloss": "qishloq xo‘jalik termini. Kolxoz va sovxozlarda chorvachilikning biror tarmog‘i bilan shug‘ullanuvchi ixtisoslashtirilgan xo‘jalik."
+  },
+  {
+   "id": "ferma#1",
+   "pos": "ot",
+   "gloss": "Mustahkam, chidamli. Qurilish texnikasi termini. Bir-biriga birlashtirilgan to‘sinlardan iborat injenerlik inshooti"
+  }
+ ],
+ "fokus": [
+  {
+   "id": "fokus#0",
+   "pos": "ot",
+   "gloss": "Markaz, biror narsaning to‘plangan joyi. Fizika termini. Nurlarning kesishgan nuqtasi (bir nuqtaga to‘planish o‘rni); nurlarni aks ettiruvchi predmet bilan shunday nuqtagacha bo‘lgan masofa."
+  },
+  {
+   "id": "fokus#1",
+   "pos": "ot",
+   "gloss": "Ko‘zbo‘yamachilik o‘yini; epchillik va mohirlikka asoslangan hiyla-nayrang"
+  }
+ ],
+ "g'arq": [
+  {
+   "id": "g'arq#0",
+   "pos": "ravish",
+   "gloss": "O‘zi bog‘lanib kelgan so‘z (so‘z birikmasi) anglatgan harakat-holatning to‘la-to‘kis, butunlay yuz berishini, yuz ber-gan holatini bildiradi."
+  },
+  {
+   "id": "g'arq#1",
+   "pos": "ravish",
+   "gloss": "suvga cho‘k(tir)ish, bo-t(ir)ish; suv toshqini yoki suvga cho‘-kib ketgan, botgan. 1 Suvga cho‘kkan, suv qa’riga botgan. O‘zi bog‘lanib kelgan so‘z (so‘z birikmasi) anglatgan harakat-holatning to‘la-to‘kis, butunlay yuz berishini, yuz ber-gan holatini bildiradi. ko‘chma Biror narsaga ko‘milib ketgan; burkangan, cho‘mgan holatli (holatda)."
+  }
+ ],
+ "gap": [
+  {
+   "id": "gap#0",
+   "pos": "ot",
+   "gloss": "1. Talaffuz qilingan (yoki yozilgan) so‘zlar, nutq. 2. Fikr-mulohaza. 3. Ish, vazifa, masala. 4. Grammatika termini. Fikr ifodalashga xizmat qiladigan sintaktik birlik"
+  },
+  {
+   "id": "gap#1",
+   "pos": "ot",
+   "gloss": "Ulfatlar, qo‘ni-qo‘nilar, qarindosh-urug‘lar orasida galma-gal o‘tkazilib turiladigan ziyofat, gurung kechasi"
+  }
+ ],
+ "gaz": [
+  {
+   "id": "gaz#0",
+   "pos": "ot",
+   "gloss": "XVII asrda golland olimi Van-Gel'mont tomonidan taqdim etilgan, taxminan yunoncha xaos so‘zi asosida yuzaga kelgan sun'iy so‘z. 1. Zarralari bir-biri bilan zich bog‘lanmagan, tarqaluvchan, turgan joyini bir tekisda to‘ldirib turadigan juda yengil modda, jism. 2. Gazsimon yonilg‘ilarning umumlashtiruvchi nomi"
+  },
+  {
+   "id": "gaz#1",
+   "pos": "ot",
+   "gloss": "Sathni o‘lchash uchun ishlatiladigan tugunli ip. Eskirgan. Metrdan kichikroq (taxminan 91,5 smga teng) uzunlik o‘lchovi"
+  },
+  {
+   "id": "gaz#2",
+   "pos": "ot",
+   "gloss": "Juda yupqa, dokaparang( shaffof) ipak mato"
+  }
+ ],
+ "gazak": [
+  {
+   "id": "gazak#0",
+   "pos": "ot",
+   "gloss": "so‘zlash. Ziyofat boshlanishida, may ichishda tortiladigan, ishtaha ochishga xizmat qiladigan yengil-elpi ovqat"
+  },
+  {
+   "id": "gazak#1",
+   "pos": "ot",
+   "gloss": "Yaraning suv yig‘ib, yiring boylab, shish hosil qilishi"
+  }
+ ],
+ "go'yo": [
+  {
+   "id": "go'yo#0",
+   "pos": "bog'lovchi",
+   "gloss": "Qiyoslash, o‘xshatish ma’nolarini ifodalash uchun xizmat qiladi."
+  },
+  {
+   "id": "go'yo#1",
+   "pos": "ot",
+   "gloss": "Aytuvchi, gapiruvchi."
+  }
+ ],
+ "grafik": [
+  {
+   "id": "grafik#0",
+   "pos": "ot",
+   "gloss": "Chizmakashlik san'ati. Kishi oti. Grafika (moyli bo‘yoq ishlatmay rasm chizish) bo‘yicha mutaxassis"
+  },
+  {
+   "id": "grafik#1",
+   "pos": "ot",
+   "gloss": "Chizma. Narsa oti. 1. Turli prosesslarning miqdoriy o‘zgarishini chiziqlar yordamida ko‘rsatuvchi diagramma. 2. Bajarilish vaqti va hajmi avvaldan aniq belgilangan ish plani"
+  }
+ ],
+ "grafika": [
+  {
+   "id": "grafika#0",
+   "pos": "ot",
+   "gloss": "Chizmakashlik san'ati. Rassomlikning moyli bo‘yoq ishlatmay rasm chizish turi"
+  },
+  {
+   "id": "grafika#1",
+   "pos": "ot",
+   "gloss": "Yozaman. Harfiy grafik vositalar sistemasi; tilshunoslikning harfiy grafik vositalar bilan tovushlar sistemasi orasidagi munosabatlarni o‘rganuvchi, belgilovchi bo‘limi"
+  }
+ ],
+ "gulband": [
+  {
+   "id": "gulband#0",
+   "pos": "ot",
+   "gloss": "botanika termini. Gul bandi. Poyaning bevosita gul unib chiqqan, gulni tutib turgan qismi"
+  },
+  {
+   "id": "gulband#1",
+   "pos": "ot",
+   "gloss": "pichoqchilik termini. Pichoqning tig‘i bilan sopini mustahkam birlashtiruvchi quyma (qalay yoki babbiy); yuzi silliqlanib, naqshlar yoki qimmatbaho toshlar bilan bezatiladi"
+  }
+ ],
+ "gullamoq": [
+  {
+   "id": "gullamoq#0",
+   "pos": "fe'l",
+   "gloss": "1 Gul ochmoq, gulga kir-moq. 2 ko‘chma. Ravnaq topmoq, rivojlanmoq; obod bo‘lmoq. 3 Gul-gul ochilmoq, go‘zallashmoq, yashna-moq; kamolga yetmoq."
+  },
+  {
+   "id": "gullamoq#1",
+   "pos": "fe'l",
+   "gloss": "Mog‘orlamoq, po‘panak bosmoq"
+  }
+ ],
+ "hap": [
+  {
+   "id": "hap#0",
+   "pos": "undov so'z",
+   "gloss": "shv. und. s. Jim!"
+  },
+  {
+   "id": "hap#1",
+   "pos": "taqlid so'z",
+   "gloss": "Og‘izning tez ochilib-yopilishini, shunda chiqadigan tovushni bil-diradi."
+  }
+ ],
+ "ich": [
+  {
+   "id": "ich#0",
+   "pos": "ot",
+   "gloss": "Ichkaridagi joy"
+  },
+  {
+   "id": "ich#1",
+   "pos": "fe'l",
+   "gloss": "Suyuqlikni ichga yutmoq, tanovul qilmoq"
+  }
+ ],
+ "ilmoq": [
+  {
+   "id": "ilmoq#0",
+   "pos": "fe'l",
+   "gloss": "Biror narsani ilgak, mix va h.k. ga osmoq, tutib olmoq, kiymoq"
+  },
+  {
+   "id": "ilmoq#1",
+   "pos": "ot",
+   "gloss": "Ilib olish, ilib ko‘tarish uchun temirdan yoki boshqa narsadan yasalgan asbob"
+  },
+  {
+   "id": "ilmoq#2",
+   "pos": "ot",
+   "gloss": "Ko‘chma: gapning zamiridagi kinoya, shama"
+  }
+ ],
+ "in": [
+  {
+   "id": "in#0",
+   "pos": "ot",
+   "gloss": "Qush, hasharot, hayvonlarning yashash, bola ochish uchun qurgan joyi, uya"
+  },
+  {
+   "id": "in#1",
+   "pos": "fe'l",
+   "gloss": "Yuqoridan pastga tushmoq, qo‘nmoq"
+  }
+ ],
+ "iroq": [
+  {
+   "id": "iroq#0",
+   "pos": "ot",
+   "gloss": "1.Iroq mamlakati nomi. 2. Shashmaqom tizimidagi oltinchi maqom nomi"
+  },
+  {
+   "id": "iroq#1",
+   "pos": "ravish",
+   "gloss": "Uzoq, olis"
+  }
+ ],
+ "is": [
+  {
+   "id": "is#0",
+   "pos": "ot",
+   "gloss": "Bo‘y, hid."
+  },
+  {
+   "id": "is#1",
+   "pos": "ot",
+   "gloss": "Tutun yoki changdan ship va devorda hosil bo‘ladigan o‘rgimchak iniga o‘xshash ipir-ipir tolalar"
+  },
+  {
+   "id": "is#2",
+   "pos": "ot",
+   "gloss": "eskirgan. Tutun."
+  }
+ ],
+ "issiq": [
+  {
+   "id": "issiq#0",
+   "pos": "sifat",
+   "gloss": "1. Harorati normadan (nisbatan) ortiq, haroratini saqlagan, haroratni saqlovchi. 2. Yoqimli, iliq. 3. Tanish."
+  },
+  {
+   "id": "issiq#1",
+   "pos": "ot",
+   "gloss": "Harorat, ob-havo, temperatura"
+  }
+ ],
+ "istak": [
+  {
+   "id": "istak#0",
+   "pos": "ot",
+   "gloss": "Xohish."
+  },
+  {
+   "id": "istak#1",
+   "pos": "ot",
+   "gloss": "Ishkom, so‘ri bag‘azlariga tok novdalarini bog‘lash uchun ishlatiladigan tol chiviqlari."
+  }
+ ],
+ "jabr": [
+  {
+   "id": "jabr#0",
+   "pos": "ot",
+   "gloss": "Majbur qilish, zo‘rlik o‘tkazish. Zulm, siquv, ezish"
+  },
+  {
+   "id": "jabr#1",
+   "pos": "ot",
+   "gloss": "eskirgan. Asli Xorazmiyning “Kitob al-jabr va al-muqobala” asari nomidan olingan; algebra al-jabr so‘zining latincha talaffuzi asosida yuzaga kelgan"
+  }
+ ],
+ "jar": [
+  {
+   "id": "jar#0",
+   "pos": "ot",
+   "gloss": "Sel o‘yib ketgan uzun chuqur yer"
+  },
+  {
+   "id": "jar#1",
+   "pos": "ot",
+   "gloss": "eskirgan. Farmonni yoki biror hodisani baland ovoz bilan e'lon qilish"
+  }
+ ],
+ "jin": [
+  {
+   "id": "jin#0",
+   "pos": "ot",
+   "gloss": "diniy. Ajina."
+  },
+  {
+   "id": "jin#1",
+   "pos": "sifat",
+   "gloss": "1. Tor, qing‘ir-qiyshiq, ovloq. 2. Eng kuchsiz nur beradigan (piltani yoqqa botirib yoqiladigan)."
+  }
+ ],
+ "jo'ra": [
+  {
+   "id": "jo'ra#0",
+   "pos": "ot",
+   "gloss": "Gap-gashtak qatnashchisi, ulfat"
+  },
+  {
+   "id": "jo'ra#1",
+   "pos": "ot",
+   "gloss": "Juft. Kosiblar bir xil, teng qilib to‘qiydigan ikki bo‘lak. (5 metr keladigan) mato"
+  }
+ ],
+ "joy": [
+  {
+   "id": "joy#0",
+   "pos": "ot",
+   "gloss": "Makon, manzil. 1.Biror kimsa yoki narsa ishg‘ol qilib turgan joy, o‘rin.2.Malum bir voqea-hodisa ro‘y bergan yer, ish-harakat, jarayon o‘rni. 3.Yer yuzining, fazoning belgili joyi"
+  },
+  {
+   "id": "joy#1",
+   "pos": "ravish",
+   "gloss": "Bafurja, bamaylixotir,kech,kiyin,aniq."
+  },
+  {
+   "id": "joy#2",
+   "pos": "ravish",
+   "gloss": "makon, manzil. 1 Bi-ror kimsa yoki narsa ishg‘ol qilib turgan yer, yuza, fazo; o‘rin, makon. 2 Ma’lum bir voqea-hodisa ro‘y bergan yer; ish-harakat, jarayon o‘rni. 3 Ma’lum bir narsa yoki ish-harakat uchun eng qulay, mos yer, o‘rin. 4 Yer yuzining, fazoning belgili, en-pop xususiyati bilan ajralib turadigan yeri, nuqtasi. 5 Geografik yoki ma’muriy xudud; taraf, tomon, o‘lka; yurt. 6 Biror narsaning ayrim qismi, yeri, bo‘lagi. 7 Badiiy asar, musiqa va sh. k. ning en-pop kerakli, qiziqarli yeri, o‘rni.8 Gap, ish, xatti-xarakat yoki belgi-larning shaxsiy baho berish uchun asos, das-tak bo‘ladigan yeri, o‘rni. 9 Yashash, hayot kechirish, yotish-turish uchun xizmat qiladigan yer; uy-joy, hovli-joy, boshpana. 10 O‘tirish yoki yotish uchun qilingan, solingan, to‘shalgan o‘rin; o‘rindiq. 11 Meros sifatida qolgan, biror kim-saga tegishli yer-mulk, hovli-joy. 12 Ish, xizmat, vazifa, o‘rin. 13 Oila, xonadon."
+  }
+ ],
+ "kadet": [
+  {
+   "id": "kadet#0",
+   "pos": "ot",
+   "gloss": "Chor Rossiyasida kadetskiy korpus deb atalgan harbiy o‘rta maktab o‘quvchisi (tarbiyalanuvchisi)."
+  },
+  {
+   "id": "kadet#1",
+   "pos": "ot",
+   "gloss": "Chor Rossiyasida konstitusion-demokratik partiya deb nomlangan kontrrevolyusion burjua monarxistik partiyasining a'zosi"
+  }
+ ],
+ "kadr": [
+  {
+   "id": "kadr#0",
+   "pos": "ot",
+   "gloss": "Biror tashkilot yoki muassasaning uzoq muddat ishlab kelayotgan tajribali xodimi, umuman barcha xodimlari"
+  },
+  {
+   "id": "kadr#1",
+   "pos": "ot",
+   "gloss": "Kinoplyonka yoki fotoplyonkadagi ayrim surat (lavha)."
+  }
+ ],
+ "kamar": [
+  {
+   "id": "kamar#0",
+   "pos": "ot",
+   "gloss": "Belbog‘. Qayish, ko‘ndan ishlangan belbog‘."
+  },
+  {
+   "id": "kamar#1",
+   "pos": "ot",
+   "gloss": "Yon bag‘ir, nishablik. Daryo, tog‘larga suv o‘yib ketgan chuqur joy"
+  }
+ ],
+ "karam": [
+  {
+   "id": "karam#0",
+   "pos": "ot",
+   "gloss": "eskirgan. Rahmdillik, mehr-shafqat, yaxshilik."
+  },
+  {
+   "id": "karam#1",
+   "pos": "ot",
+   "gloss": "Оtbarglari o‘ram bo‘lib o‘sadigan sabzavot"
+  }
+ ],
+ "kasal": [
+  {
+   "id": "kasal#0",
+   "pos": "sifat",
+   "gloss": "Nosog‘lom, xasta, betob."
+  },
+  {
+   "id": "kasal#1",
+   "pos": "ot",
+   "gloss": "Xastalik. 2. Xasta kishi, betob kishi"
+  }
+ ],
+ "kasr": [
+  {
+   "id": "kasr#0",
+   "pos": "ot",
+   "gloss": "Siniq, parcha. Matematika termini; miqdor birligining qismi."
+  },
+  {
+   "id": "kasr#1",
+   "pos": "ot",
+   "gloss": "Shikastalik, nuqsonlilik"
+  }
+ ],
+ "katolik": [
+  {
+   "id": "katolik#0",
+   "pos": "sifat",
+   "gloss": "Katolitsizmga oid; ka-tolitsizm mazhabidagi"
+  },
+  {
+   "id": "katolik#1",
+   "pos": "ot",
+   "gloss": "Katolitsizm mazhabida-gi, katolitsizmga e’tiqod qiluvchi kishi."
+  }
+ ],
+ "kindik": [
+  {
+   "id": "kindik#0",
+   "pos": "ot",
+   "gloss": "Dor arqonlari tutib turuvchi xodalarning kesishgan joyi"
+  },
+  {
+   "id": "kindik#1",
+   "pos": "ot",
+   "gloss": "Qorindagi bolani ona tanasi bilan birlashtiruvchi, bolani oziqa moddalari bilan ta'minlovchi, chaqaloq tug‘ilganda kesiladigan ichak; shuning o‘rni (chuqurcha)."
+  }
+ ],
+ "klassik": [
+  {
+   "id": "klassik#0",
+   "pos": "sifat",
+   "gloss": "Klassiklar tomonidan yaratilgan, xalklarning iftixoriga aylan-gan, namuna bo‘ladigan; mumtoz. 2 Qadimgi (antik) tillar va adabiyot-larni o‘rganishga oid, aloqador."
+  },
+  {
+   "id": "klassik#1",
+   "pos": "ot",
+   "gloss": "birinchi da-rajaga oid, namunaviy. 1 Fan, san’at, madaniyat, adabiyotning mashqur, ilmiy ishlari, asarlari milliy va jahon fani va madaniyati uchun ahamiyatli bo‘lgan, shu sohada boshqalarga namuna bo‘ladigan, e’ti-rof etilgan arbobi. 2 Klassik filologiya mutaxassisi.3 Klassitsizm vakili, izdoshi, taraf-dori."
+  }
+ ],
+ "kun": [
+  {
+   "id": "kun#0",
+   "pos": "ot",
+   "gloss": "1. Sutkaning ertalabdan kechqurungacha bo‘lgan qismi. 2. Kun chiqqandan yana kun chiqqungacha bo‘lgan vaqt"
+  },
+  {
+   "id": "kun#1",
+   "pos": "ot",
+   "gloss": "Yerga issiqlik va nur taratib turuvchi planeta, quyosh, oftob."
+  }
+ ],
+ "kuya": [
+  {
+   "id": "kuya#0",
+   "pos": "ot",
+   "gloss": "1. O‘choqda, qozon tagida hosil bo‘ladigan qurum, qorakuya. 2. Ekinga tushadigan qora gardga o‘xshash kasallik, mog‘or."
+  },
+  {
+   "id": "kuya#1",
+   "pos": "ot",
+   "gloss": "Yungli (junli) gazlama, buyumlarni qirqib ketadigan zararkunanda hasharot"
+  }
+ ],
+ "lek": [
+  {
+   "id": "lek#0",
+   "pos": "bog'lovchi",
+   "gloss": "ain. lekin."
+  },
+  {
+   "id": "lek#1",
+   "pos": "ot",
+   "gloss": "Albaniya Xalq Respublikasining asosiy pul birligi."
+  }
+ ],
+ "lirik": [
+  {
+   "id": "lirik#0",
+   "pos": "sifat",
+   "gloss": "Lirikaga oid, lirikaga xos xu-susiyatlarni, his-tuyg‘ularni, kechinmalar-ni ifodalovchi."
+  },
+  {
+   "id": "lirik#1",
+   "pos": "ot",
+   "gloss": "Lirik asar yozadigan, his-haya-jonli she’rlar yozadigan shoir."
+  }
+ ],
+ "logik": [
+  {
+   "id": "logik#0",
+   "pos": "ot",
+   "gloss": "mantiqshunos."
+  },
+  {
+   "id": "logik#1",
+   "pos": "sifat",
+   "gloss": "mantiqiy."
+  }
+ ],
+ "lozimlik": [
+  {
+   "id": "lozimlik#0",
+   "pos": "ot",
+   "gloss": "Lozim (kerak) ekanlik."
+  },
+  {
+   "id": "lozimlik#1",
+   "pos": "sifat",
+   "gloss": "Lozim, ishton bo‘ladi-gan, ishton qilishga yaroqli (ishtonbop) gazlama."
+  }
+ ],
+ "luqma": [
+  {
+   "id": "luqma#0",
+   "pos": "ot",
+   "gloss": "Og‘izga olingan ovqat. Tishlam, qultum (ovqat)."
+  },
+  {
+   "id": "luqma#1",
+   "pos": "ot",
+   "gloss": "Kimningdir nutqi davomida boshqa kishi tomonidan qistirilgan jumla (so‘z, gap)."
+  }
+ ],
+ "ma'mur": [
+  {
+   "id": "ma'mur#0",
+   "pos": "ot",
+   "gloss": "Topshiriq, buyruq oluvchi, tobe; mansabdor, boshliq. 1.Boshqarish va ijro huquqiga ega bo‘lgan mansabdor, boshliq. 2 Ma’mur"
+  },
+  {
+   "id": "ma'mur#1",
+   "pos": "ravish",
+   "gloss": "Ishlangan, ishlov berilgan (yer)"
+  },
+  {
+   "id": "ma'mur#2",
+   "pos": "ot",
+   "gloss": "topshiriq, buy-ruq oluvchi, tobe; mansabdor, boshliq. 1 Boshqarish va ijro huquqiga ega bo‘lgan mansabdor, boshliq. 2 Ma’mur (erkaklar ismi).2 Ma’mur (erkaklar ismi)."
+  },
+  {
+   "id": "ma'mur#3",
+   "pos": "sifat",
+   "gloss": "ishlangan, ish-lov berilgan (yer); odam yashaydigan, obod] Obod va farovon, bekamu ko‘st; to‘kin"
+  }
+ ],
+ "manqa": [
+  {
+   "id": "manqa#0",
+   "pos": "sifat",
+   "gloss": "Dimog‘ida gapiruvchi. 2 shv. Mishiq."
+  },
+  {
+   "id": "manqa#1",
+   "pos": "ot",
+   "gloss": "Ot va boshqa yakka tuyokdi hay-vonlarda bo‘ladigan, ba’zan odamga ham o‘ta-digan yuqumli kasallik"
+  }
+ ],
+ "matematik": [
+  {
+   "id": "matematik#0",
+   "pos": "sifat",
+   "gloss": "Matematikaga oid, ma-tematika qoidalariga asoslangan."
+  },
+  {
+   "id": "matematik#1",
+   "pos": "ot",
+   "gloss": "Matematika olimi, mu-taxassisi."
+  }
+ ],
+ "metafizik": [
+  {
+   "id": "metafizik#0",
+   "pos": "ot",
+   "gloss": "Metafizikaga, metafi-zika prinsiplariga asoslangan"
+  },
+  {
+   "id": "metafizik#1",
+   "pos": "sifat",
+   "gloss": "Metafizika tarafdori, metafizika prinsiplariga amal qiluvchi, metafizika metodlarini qo‘llovchi shaxs."
+  }
+ ],
+ "mexanik": [
+  {
+   "id": "mexanik#0",
+   "pos": "sifat",
+   "gloss": "1 Mexanikaga oid, mexani-ka fanini o‘rganadigan. 2 Mexanizm yordami bilan ishlaydigan. 3 ko‘chma G‘ayriixtiyoriy ravishda sodir bo‘lgan, yo‘l qo‘yilgan."
+  },
+  {
+   "id": "mexanik#1",
+   "pos": "ot",
+   "gloss": "1 Mexanika mutaxassisi. 2 Mashinalarni nazorat qiluvchi va ishga soluvchi lavozimli kishi, mutaxas-sis."
+  }
+ ],
+ "mijoz": [
+  {
+   "id": "mijoz#0",
+   "pos": "ot",
+   "gloss": "Bog‘lanmoq, muomalada bo‘lmoq. Doimiy ravishda bir kishidan sotib oluvchi shaxs"
+  },
+  {
+   "id": "mijoz#1",
+   "pos": "ot",
+   "gloss": "Tabiat, fe'l-atvor, ruhiyat. Inson tabiatining xususiyati, insonning tashqi dunyo taassurotlarini singdirish, ulardan ta'sirlanish va ularga javob berish xususiyati."
+  }
+ ],
+ "mil": [
+  {
+   "id": "mil#0",
+   "pos": "ot",
+   "gloss": "Mingta ikki qadamlik. Dengizda 1852 metrga, quruqlikda 7420 metrga teng masofa."
+  },
+  {
+   "id": "mil#1",
+   "pos": "ot",
+   "gloss": "Qalam, surma. Uchi ingichkalanib boradigan temir tayoqcha."
+  }
+ ],
+ "milk": [
+  {
+   "id": "milk#0",
+   "pos": "ot",
+   "gloss": "Qobiq, parda. Tish, tirnoq, kiprik ildizini qoplab turuvchi et, mushak to‘qima."
+  },
+  {
+   "id": "milk#1",
+   "pos": "ot",
+   "gloss": "Matoning titilib ketmaydigan qilib to‘qilgan cheti, qirg‘og‘i."
+  }
+ ],
+ "mineral": [
+  {
+   "id": "mineral#0",
+   "pos": "sifat",
+   "gloss": "Tarkibida mineral bor, mineraldan tarkib topgan"
+  },
+  {
+   "id": "mineral#1",
+   "pos": "ot",
+   "gloss": "Kon, ruda. Yer qobig‘i tarkibida uchraydigan tabiiy ximik element yoki shularning birikmasi."
+  }
+ ],
+ "mingboshi": [
+  {
+   "id": "mingboshi#0",
+   "pos": "ot",
+   "gloss": "eski. Revolyusiyadan ilgari mahalliy hokimiyat organlarida yuzboshidan yuqori pog‘onada turuvchi amaldor"
+  },
+  {
+   "id": "mingboshi#1",
+   "pos": "ot",
+   "gloss": "Pilla qurti pilla o‘rash davrida dastak qilib qo‘yiladigan o‘t, pechakgul."
+  }
+ ],
+ "mistik": [
+  {
+   "id": "mistik#0",
+   "pos": "sifat",
+   "gloss": "Mistikaga, mistitsizmga oid, mistakadan, tasavvufdan iborat bo‘l-gan, mistitsizm ruhidagi."
+  },
+  {
+   "id": "mistik#1",
+   "pos": "ot",
+   "gloss": "1 Mistitsizm tarafdori. 2 G‘ayritabiiy narsalarga, mo‘jizalar-ga ishonuvchi."
+  }
+ ],
+ "modda": [
+  {
+   "id": "modda#0",
+   "pos": "ot",
+   "gloss": "Jism, materiya. Jismlarni tashkil qiluvchi narsa."
+  },
+  {
+   "id": "modda#1",
+   "pos": "ot",
+   "gloss": "Tekstning numerlangan har bir mustaqil qismi"
+  }
+ ],
+ "mumiyo": [
+  {
+   "id": "mumiyo#0",
+   "pos": "ot",
+   "gloss": "Poroshok (kukun) holatidagi qizg‘ish-jigar rang mineral bo‘yoq."
+  },
+  {
+   "id": "mumiyo#1",
+   "pos": "ot",
+   "gloss": "Xalq medisinasida singan suyaklarni davolash uchun ishlatiladigan mumsimon organik modda."
+  },
+  {
+   "id": "mumiyo#2",
+   "pos": "ot",
+   "gloss": "Chirib ketishdan saqlab qolish maqsadida bal'zam, mumiyo bilan maxsus ishlov berilgan jasad."
+  }
+ ],
+ "musallas": [
+  {
+   "id": "musallas#0",
+   "pos": "ot",
+   "gloss": "Uch qismli. Adabiyotshunoslik termini; bandlari uch misradan tuzilgan she'r."
+  },
+  {
+   "id": "musallas#1",
+   "pos": "ot",
+   "gloss": "Uzumdan tayyorlangan xonaki vino (uch xil komponentdan tayyorlangani ko‘zda tutilgan bo‘lsa kerak)."
+  }
+ ],
+ "nafas": [
+  {
+   "id": "nafas#0",
+   "pos": "ot",
+   "gloss": "Ichga olib, chiqariladigan havo, tin, dam."
+  },
+  {
+   "id": "nafas#1",
+   "pos": "ot",
+   "gloss": "Juda qisqa vaqt, lahza, on"
+  }
+ ],
+ "nefrit": [
+  {
+   "id": "nefrit#0",
+   "pos": "ot",
+   "gloss": "Buyrak. Medisina termini. Buyrak yallig‘lanishi kasalligi."
+  },
+  {
+   "id": "nefrit#1",
+   "pos": "ot",
+   "gloss": "Buyrak. Mineralogiya termini. Nim yashil rang mineral; naqqoshlikda ishlatiladigan nim yashil tosh"
+  }
+ ],
+ "nominal": [
+  {
+   "id": "nominal#0",
+   "pos": "sifat",
+   "gloss": "Belgilangan, yozib ko‘r-satilgan (narx, baho, o‘lcham va sh. k. haqida)."
+  },
+  {
+   "id": "nominal#1",
+   "pos": "ot",
+   "gloss": "nomi yozilgan. Qog‘oz va tanga pullar, qimmatbaho qog‘ozlar, mol va sh.k. ning belgilangan, ustiga yozilgan bahosi."
+  }
+ ],
+ "nor": [
+  {
+   "id": "nor#0",
+   "pos": "ot",
+   "gloss": "eskirgan. Anor."
+  },
+  {
+   "id": "nor#1",
+   "pos": "ot",
+   "gloss": "Erkak. Bir o‘rkachli erkak tuya."
+  },
+  {
+   "id": "nor#2",
+   "pos": "ot",
+   "gloss": "Anor (olov tusli xol)."
+  }
+ ],
+ "nota": [
+  {
+   "id": "nota#0",
+   "pos": "ot",
+   "gloss": "Belgi, alomat. Muzikashunoslik termini. 1. Muzikal tovushni ko‘rsatuvchi shartli grafik belgi. 2. Notalar yozilgan varaqlar."
+  },
+  {
+   "id": "nota#1",
+   "pos": "ot",
+   "gloss": "Mulohaza, nuqtai nazar, izoh. Diplomatiya termini. Bir davlatning ikkinchi davlatga yozgan rasmiy diplomatik murojaatnomasi"
+  }
+ ],
+ "o'ho'": [
+  {
+   "id": "o'ho'#0",
+   "pos": "undov so'z",
+   "gloss": "Taajjub, hayrat kabi his-larni ifodalaydi."
+  },
+  {
+   "id": "o'ho'#1",
+   "pos": "taqlid so'z",
+   "gloss": "Yo‘tal tovushini ifo-dalaydi."
+  }
+ ],
+ "o'lan": [
+  {
+   "id": "o'lan#0",
+   "pos": "ot",
+   "gloss": "Sernam, namli. Sernam o‘t, maysa."
+  },
+  {
+   "id": "o'lan#1",
+   "pos": "ot",
+   "gloss": "Qo‘shiq."
+  }
+ ],
+ "o'pka": [
+  {
+   "id": "o'pka#0",
+   "pos": "ot",
+   "gloss": "Nafas olish organi."
+  },
+  {
+   "id": "o'pka#1",
+   "pos": "ot",
+   "gloss": "Ta'na, gina, yozg‘iriq"
+  }
+ ],
+ "o'q": [
+  {
+   "id": "o'q#0",
+   "pos": "ot",
+   "gloss": "1. Kamonga qo‘yib otiladigan nayza. 2. Issiq qurollardan otiladigan turli xil snaryad."
+  },
+  {
+   "id": "o'q#1",
+   "pos": "ot",
+   "gloss": "1. Ikki uchiga g‘ildirak o‘rnatiladigan tekis qattiq predmet (yog‘och, metall). 2. Aylanuvchi jism qutblarini birlashtiruvchi tik chiziq, shu chiziqda joylashgan qism"
+  }
+ ],
+ "o'ra": [
+  {
+   "id": "o'ra#0",
+   "pos": "fe'l",
+   "gloss": "Atorofini berkitmoq, qurshamoq, chulg‘amoq"
+  },
+  {
+   "id": "o'ra#1",
+   "pos": "ot",
+   "gloss": "Sabzavot saqlash uchun yoki boshqa maqsadda maxsus qazilgan, og‘zi tor, osti kengroq chuqurlik"
+  }
+ ],
+ "o'rim": [
+  {
+   "id": "o'rim#0",
+   "pos": "ot",
+   "gloss": "Beda, don o‘simliklarining yig‘im-terimi ."
+  },
+  {
+   "id": "o'rim#1",
+   "pos": "ot",
+   "gloss": "Soch, tola kabilarning o‘rilgan holati"
+  }
+ ],
+ "o'sma": [
+  {
+   "id": "o'sma#0",
+   "pos": "ot",
+   "gloss": "Qoshga rang berish, o‘sishini yaxshilash maqsadida foydalaniladigan o‘simlik, shundan siqib chiqariladigan suyuqlik."
+  },
+  {
+   "id": "o'sma#1",
+   "pos": "ot",
+   "gloss": "Shish, yomon shish, saraton kasali"
+  }
+ ],
+ "o'tin": [
+  {
+   "id": "o'tin#0",
+   "pos": "fe'l",
+   "gloss": "Avf etishni, kechirishni iltimos qilmoq"
+  },
+  {
+   "id": "o'tin#1",
+   "pos": "ot",
+   "gloss": "Qirqib, yorib, yoqish uchun moslangan yog‘och"
+  }
+ ],
+ "og'iz": [
+  {
+   "id": "og'iz#0",
+   "pos": "ot",
+   "gloss": "Ikki lab oralig‘i, ikki jag‘ oralig‘idagi bo‘shliq."
+  },
+  {
+   "id": "og'iz#1",
+   "pos": "ot",
+   "gloss": "Yangi tuqqan sigirning birinchi kunlarda bergan sutidan tayyorlanadigan, qo‘ni-qo‘shniga ma'lum qilish maqsadida tarqatiladigan oqliq; palla."
+  }
+ ],
+ "olmos": [
+  {
+   "id": "olmos#0",
+   "pos": "ot",
+   "gloss": "botanika termini. Zaharli, sariq gulli yovvoyi o‘t (ayiqtovonning bir turi)."
+  },
+  {
+   "id": "olmos#1",
+   "pos": "ot",
+   "gloss": "Tovlanuvchan qattiq qimmatbaho mineral tosh (ishlov berilgani bril'yant deb yuritiladi)."
+  }
+ ],
+ "ombor": [
+  {
+   "id": "ombor#0",
+   "pos": "ot",
+   "gloss": "Yig‘moq, to‘ldirmoq. Turli narsalar ma'lum tartibda saqlanadigan xona, bino."
+  },
+  {
+   "id": "ombor#1",
+   "pos": "ot",
+   "gloss": "Devor tagidan o‘tadigan suv yo‘li"
+  }
+ ],
+ "oqibat": [
+  {
+   "id": "oqibat#0",
+   "pos": "ravish",
+   "gloss": "Hamma narsa (voqea yoki harakat-lar) bo‘lib o‘tgandan keyin, oxiri, nati-jada, oxir-pirovardida, nihoyat."
+  },
+  {
+   "id": "oqibat#1",
+   "pos": "ot",
+   "gloss": "1.Natija, yakun, samara; iz, asar; ergashish, ta’qib qilish. Qadrdonlik, do‘stlik tuyg‘usi, mehr, muhabbat va shundan kelib chiqadigan yaxshi munosabat; muruvvat.2. Oxirgi yakun, natija."
+  }
+ ],
+ "ota": [
+  {
+   "id": "ota#0",
+   "pos": "ot",
+   "gloss": "Farzand ko‘rgan erkak kishi."
+  },
+  {
+   "id": "ota#1",
+   "pos": "ot",
+   "gloss": "eskirgan. Suv o‘rtasidagi quruqlik, orol"
+  }
+ ],
+ "oy": [
+  {
+   "id": "oy#0",
+   "pos": "ot",
+   "gloss": "vaqt o‘lchovi. O‘rta hisobda 30 kunlik muddat, yilning o‘n ikkidan bir qismi."
+  },
+  {
+   "id": "oy#1",
+   "pos": "ot",
+   "gloss": "Yerning tabiiy yo‘ldoshi, tunda quysh nurini yerga aks ettirib turuvchi planeta."
+  }
+ ],
+ "oyoq": [
+  {
+   "id": "oyoq#0",
+   "pos": "ot",
+   "gloss": "Jonli organizmning yurishga, tik turishga xizmat qiladigan organi."
+  },
+  {
+   "id": "oyoq#1",
+   "pos": "ot",
+   "gloss": "eskirgan. Kosa, qadah"
+  }
+ ],
+ "oz": [
+  {
+   "id": "oz#0",
+   "pos": "ravish",
+   "gloss": "Kam, miqdori nisbatan ko‘p bo‘lmagan."
+  },
+  {
+   "id": "oz#1",
+   "pos": "fe'l",
+   "gloss": "Oriqlamoq, etidan yo‘qotmoq."
+  },
+  {
+   "id": "oz#2",
+   "pos": "fe'l",
+   "gloss": "Adashmoq, to‘g‘ri yo‘ldan chetga chiqmoq"
+  }
+ ],
+ "palak": [
+  {
+   "id": "palak#0",
+   "pos": "ot",
+   "gloss": "Poliz o‘simligining tanasi."
+  },
+  {
+   "id": "palak#1",
+   "pos": "ot",
+   "gloss": "Osmon. Sathini enlaydigan doira shakli tushirilib, sidirg‘asiga ipak bilan (asosan qizil ipak bilan) tikilib, devorga osiladigan bezak buyumi."
+  }
+ ],
+ "palata": [
+  {
+   "id": "palata#0",
+   "pos": "ot",
+   "gloss": "Saroy. Qonun chiqaruvchi davlat organining tarkibiy qismi."
+  },
+  {
+   "id": "palata#1",
+   "pos": "ot",
+   "gloss": "Shifoxonada kasallar yotadigan har bir xona"
+  }
+ ],
+ "pand": [
+  {
+   "id": "pand#0",
+   "pos": "ot",
+   "gloss": "Aldash. Pand bermoq (aldamoq)."
+  },
+  {
+   "id": "pand#1",
+   "pos": "ot",
+   "gloss": "Nasihat. Pand-nasihat."
+  }
+ ],
+ "paqir": [
+  {
+   "id": "paqir#0",
+   "pos": "ot",
+   "gloss": "Mis. Chelak (asli misdan yasalgan), satil."
+  },
+  {
+   "id": "paqir#1",
+   "pos": "ot",
+   "gloss": "eskirgan. Qiymati ikki tiyinga teng chaqa pul (asli misdan yasalgan)."
+  }
+ ],
+ "parcha": [
+  {
+   "id": "parcha#0",
+   "pos": "ot",
+   "gloss": "Porcha. Butundan ajratilgan bo‘lak, qism."
+  },
+  {
+   "id": "parcha#1",
+   "pos": "ot",
+   "gloss": "Oltin, kumush iplar qo‘shib to‘qilgan shohi mato, zarbof(t)."
+  }
+ ],
+ "partiya": [
+  {
+   "id": "partiya#0",
+   "pos": "ot",
+   "gloss": "Guruh, bo‘lim. Biror sinfning siyosiy tashkilotga uyushgan ilg‘or qismi."
+  },
+  {
+   "id": "partiya#1",
+   "pos": "ot",
+   "gloss": "1. Bir yo‘la jo‘natilgan yoki qabul qilib olingan tovarlar. 2. Tugal o‘yin"
+  }
+ ],
+ "pashmak": [
+  {
+   "id": "pashmak#0",
+   "pos": "ot",
+   "gloss": "Un, yog‘, qanddan tola-tola qilib pishirib tayyorlangan shirinlik."
+  },
+  {
+   "id": "pashmak#1",
+   "pos": "ot",
+   "gloss": "Sho‘ralar oilasiga mansub, tanasi qalin tola va tangachalar bilan qoplangan bir yillik o‘simlik."
+  }
+ ],
+ "passiv": [
+  {
+   "id": "passiv#0",
+   "pos": "sifat",
+   "gloss": "Atrofdagi narsa va hodisalarga, kishilarga nisbatan befarq, loqayd qaraydigan; g'ayratsiz, faoliyatsiz, shijoatsiz; zid. aktiv II, faol."
+  },
+  {
+   "id": "passiv#1",
+   "pos": "ot",
+   "gloss": "buxgalteriya termini. 1 Korxona va tashkilotlarning barcha qarzlari va majburiyatlari. 2 Buxgalteriya balansining o'ng tomoni: korxona va tshkilotlarning mansubligi va maqsadiga ko'ra guruhlangan mablag'larining (o'z zaxiralari, boshqa muassasalardan olingan qarzlar) hosil bo'lish manbalarini ifodalaydi; zid. aktiv I."
+  }
+ ],
+ "paxmoq": [
+  {
+   "id": "paxmoq#0",
+   "pos": "ot",
+   "gloss": "Bir tomoni tukli, mayin va qalin ip gazlama; bumazey."
+  },
+  {
+   "id": "paxmoq#1",
+   "pos": "sifat",
+   "gloss": "Tartibsiz o‘sib ketgan, o‘siq, xurpaygan. 2 Shox-shabbasi tartibsiz o‘sib tarvaqaylagan sada shaklidagi. 3 Yungi yoki soch-soqoli o‘siq, baroq."
+  }
+ ],
+ "pay": [
+  {
+   "id": "pay#0",
+   "pos": "ot",
+   "gloss": "xissa, ulush. Biror shirkat, aksiyadorlar jamiyati ishida qat-nashish uchun qo‘shiladigan hissa, ulush"
+  },
+  {
+   "id": "pay#1",
+   "pos": "ko'makchi",
+   "gloss": "ovon, oyoq; iz. (asosan o‘.p. va j.k. shaklida) Biror maqsadni amalga oshirish yo‘lidagi astoydil harakat, urinish, qasd."
+  },
+  {
+   "id": "pay#2",
+   "pos": "ot",
+   "gloss": "tomir, pay, asab. 1 anat. Tana mushaklarini suyakka biriktirib turuvchi mustahkam, elastik to‘qima. ovon, oyoq; iz. (asosan o‘.p. va j.k. shaklida) Biror maqsadni amalga oshirish yo‘lidagi astoydil harakat, urinish, qasd. sft. ko‘chma Mehnatda pishgan, chayir. oyoq, qadam] esk. Oyoq, qa-dam."
+  }
+ ],
+ "pix": [
+  {
+   "id": "pix#0",
+   "pos": "ot",
+   "gloss": "Erkak parranda oyog‘idagi uchli muguz (hujum qilish quroli bo‘lib xizmat qiladi)."
+  },
+  {
+   "id": "pix#1",
+   "pos": "ot",
+   "gloss": "Mog‘or, po‘panak."
+  }
+ ],
+ "pora": [
+  {
+   "id": "pora#0",
+   "pos": "ot",
+   "gloss": "Pul. O‘z manfaatiga xizmat qildirish maqsadida g‘ayri qonuniy yo‘l bilan beriladigan pul yoki buyum, rishvat"
+  },
+  {
+   "id": "pora#1",
+   "pos": "ot",
+   "gloss": "Parcha, bo‘lak, burda."
+  }
+ ],
+ "potensial": [
+  {
+   "id": "potensial#0",
+   "pos": "sifat",
+   "gloss": "Biron-bir jihatdan imkoniyatlar, kuch-qudrat darajasi; foydalanilishi mumkin bo'lgan vositalar, imkoniyatlar majmui. 2 Foydalanilishi mumkin bo'lgan, ammo royobga chiqmagan."
+  },
+  {
+   "id": "potensial#1",
+   "pos": "ot",
+   "gloss": "Elektr yoki magnit maydonining ma'lum nuqtadagi holatini belgilaydigan miqdor, kattalik."
+  }
+ ],
+ "pozitiv": [
+  {
+   "id": "pozitiv#0",
+   "pos": "sifat",
+   "gloss": "Pozitivga aloqador; narsaning haqiqiy ko‘rinishini aks ettiradigan. 2 Faktlarga, tajribaga asoslangan; ishonchli, tasdiqlovchi."
+  },
+  {
+   "id": "pozitiv#1",
+   "pos": "ot",
+   "gloss": "musbat, ijobiy. Negativdan ko‘chirilgan va narsaning haqiqiy rang-tusini (oq, qora yoki boshqa ranglarni) aks ettiradigan fotosurat va shunday surat tushirilgan plastinka yoki plyonka;"
+  }
+ ],
+ "prospekt": [
+  {
+   "id": "prospekt#0",
+   "pos": "ot",
+   "gloss": "Кo‘rinish, ko‘zdan kechirish. Katta uzunlikka ega keng va to‘g‘ri ko‘cha."
+  },
+  {
+   "id": "prospekt#1",
+   "pos": "ot",
+   "gloss": "Ko‘rinish, ko‘zdan kechirish. Yozilishi, bosib chiqarilishi planlashtirilgan asarning maqsadi, vazifasi, tuzilishi haqidagi qisqacha bayon"
+  }
+ ],
+ "pul": [
+  {
+   "id": "pul#0",
+   "pos": "ot",
+   "gloss": "1. Oqcha. 2. Eskirgan. Yarim tiyin."
+  },
+  {
+   "id": "pul#1",
+   "pos": "ot",
+   "gloss": "Ko‘prik. (105 b.)"
+  }
+ ],
+ "qadoq": [
+  {
+   "id": "qadoq#0",
+   "pos": "ot",
+   "gloss": "Tarozi pallasiga qo‘yiladigan o‘lchoq toshi. Eskirgan. 409,5 grammga teng og‘irlik o‘lchovi."
+  },
+  {
+   "id": "qadoq#1",
+   "pos": "ot",
+   "gloss": "Qo‘l-oyoqda surkalaverib, qotib qolgan teri parchasi"
+  },
+  {
+   "id": "qadoq#2",
+   "pos": "ot",
+   "gloss": "Chinni yoki shisha bo‘laklarini ulashda ishlatiladigan metall skobalar, chega."
+  }
+ ],
+ "qalay": [
+  {
+   "id": "qalay#0",
+   "pos": "ot",
+   "gloss": "Kumush rangli yumshoq, turli shaklga osongina kiritiladigan metall."
+  },
+  {
+   "id": "qalay#1",
+   "pos": "sifat",
+   "gloss": "so‘zlash"
+  }
+ ],
+ "qani": [
+  {
+   "id": "qani#0",
+   "pos": "da'vat so'z",
+   "gloss": "nutq boshlanganini ta'kidlovchi, undash, da'vat ma'nosini ifodalovchi so‘z."
+  },
+  {
+   "id": "qani#1",
+   "pos": "olmosh",
+   "gloss": "Qayerda?"
+  }
+ ],
+ "qarta": [
+  {
+   "id": "qarta#0",
+   "pos": "ot",
+   "gloss": "Ekin ekiladigan ayrim (odatda bir ariqdan suv ichadigan) yer uchastkasi, paykal, taxta."
+  },
+  {
+   "id": "qarta#1",
+   "pos": "ot",
+   "gloss": "Otning yo‘g‘on ichagi, shundan tayyorlangan ovqat."
+  },
+  {
+   "id": "qarta#2",
+   "pos": "ot",
+   "gloss": "Qog‘oz. Rasm yoki xol tushirilgan karton qog‘ozchalar, shular bilan o‘ynaladigan o‘yin."
+  }
+ ],
+ "qat": [
+  {
+   "id": "qat#0",
+   "pos": "fe'l",
+   "gloss": "Kesish, qirqish; uzish, uzilish"
+  },
+  {
+   "id": "qat#1",
+   "pos": "ot",
+   "gloss": "Ustiga qamish qalam uchini qo‘yib turib, pichoq bilan kesish uchun suyakdan yasalgan taxtacha"
+  }
+ ],
+ "qavs": [
+  {
+   "id": "qavs#0",
+   "pos": "ot",
+   "gloss": "Egilgan. Ikki (ochiluvchi va yopiluvchi) qismdan iborat kamonsimon belgi."
+  },
+  {
+   "id": "qavs#1",
+   "pos": "ot",
+   "gloss": "1. Joylanishi o‘qyoyga o‘xshash bo‘lgani asosida nomlanganyulduzlar turkumi. 2. Eskirgan. Quyosh yilining 22 noyabrdan 21 dekabr' oralig‘iga to‘g‘ri keladigan to‘qqizinchi oyi nomi."
+  }
+ ],
+ "qayin": [
+  {
+   "id": "qayin#0",
+   "pos": "ot",
+   "gloss": "Erga xotinning, xotinga erning qarindoshi (qarindoshlik bildiruvchi so‘zdan oldin keladi)."
+  },
+  {
+   "id": "qayin#1",
+   "pos": "ot",
+   "gloss": "Terakka o‘xshab tik o‘sadigan po‘sti oq shimol daraxti"
+  }
+ ],
+ "qayish": [
+  {
+   "id": "qayish#0",
+   "pos": "fe'l",
+   "gloss": "Egilmoq, yon bosmoq, ko‘maklashmoq"
+  },
+  {
+   "id": "qayish#1",
+   "pos": "ot",
+   "gloss": "Tasma, kamar"
+  }
+ ],
+ "qazi": [
+  {
+   "id": "qazi#0",
+   "pos": "fe'l",
+   "gloss": "Yerni o‘yib, chuqur hosil qilmoq, kavlab olmoq"
+  },
+  {
+   "id": "qazi#1",
+   "pos": "ot",
+   "gloss": "Otning to‘sh va peshnop go‘shti shulardan yo‘g‘on ichakka tiqib tayyorlangan mahsulot"
+  }
+ ],
+ "qiron": [
+  {
+   "id": "qiron#0",
+   "pos": "ot",
+   "gloss": "Yoppasiga halok qilish."
+  },
+  {
+   "id": "qiron#1",
+   "pos": "ot",
+   "gloss": "Birlashish, duch kelish. Burjda ikki planetaning bir-biri bilan yaqinlashuvi. Munajjimlar shu holatni baxt keltiruvchi belgi hisoblagan"
+  }
+ ],
+ "qirov": [
+  {
+   "id": "qirov#0",
+   "pos": "ot",
+   "gloss": "Sovuq sathda paydo bo‘ladigan qor shaklli mayda muz kristallari (yog‘inning bir turi)."
+  },
+  {
+   "id": "qirov#1",
+   "pos": "ot",
+   "gloss": "Mollarning tilini qoplaydigan oqish rangli kasallik."
+  },
+  {
+   "id": "qirov#2",
+   "pos": "ot",
+   "gloss": "Charxlangan pichoq, o‘roq kabilan tig‘ida hosil bo‘ladigan, qayrab tushirib yuboriladigan kukunlar."
+  }
+ ],
+ "qix": [
+  {
+   "id": "qix#0",
+   "pos": "taqlid so'z",
+   "gloss": "Tomoqni qirganda yoki tomoq qirib kulganda chiqadigan tovushni bildiradi."
+  },
+  {
+   "id": "qix#1",
+   "pos": "sifat",
+   "gloss": "ayn. qixa.Kir, iflos."
+  }
+ ],
+ "qiyom": [
+  {
+   "id": "qiyom#0",
+   "pos": "ot",
+   "gloss": "Quyuq sharbat."
+  },
+  {
+   "id": "qiyom#1",
+   "pos": "ot",
+   "gloss": "Tik turish. Tik, tepa, baland"
+  }
+ ],
+ "qizilcha": [
+  {
+   "id": "qizilcha#0",
+   "pos": "ot",
+   "gloss": "Badanda qizilsimon toshma chiqadigan yuqumli kasallik (bolalikda o‘tadigan kasalliklardan biri)."
+  },
+  {
+   "id": "qizilcha#1",
+   "pos": "ot",
+   "gloss": "so‘zlash. Qizil lavlagi"
+  }
+ ],
+ "qo'ng'ir": [
+  {
+   "id": "qo'ng'ir#0",
+   "pos": "sifat",
+   "gloss": "Qora-sariq rangli, to‘q malla. 2 To‘q kulrang, qoramtir."
+  },
+  {
+   "id": "qo'ng'ir#1",
+   "pos": "ot",
+   "gloss": "Qo‘ng‘irsimonlar oilasiga mansub qush: tumshug‘i o‘tkir, oyoqlari kalta, boshida ikkita kokil o‘sib chiqqan, pati jigarrang o‘rdak."
+  }
+ ],
+ "qo'sha": [
+  {
+   "id": "qo'sha#0",
+   "pos": "ravish",
+   "gloss": "ayn. qo‘sh II 2."
+  },
+  {
+   "id": "qo'sha#1",
+   "pos": "ravish",
+   "gloss": "Ikkita, bir juft; juft."
+  }
+ ],
+ "qo'zi": [
+  {
+   "id": "qo'zi#0",
+   "pos": "fe'l",
+   "gloss": "Yana qaytadan kuchli ravishda yuzaga kelmoq"
+  },
+  {
+   "id": "qo'zi#1",
+   "pos": "ot",
+   "gloss": "Qo‘yning bir yoshga to‘lmagan bolasi"
+  }
+ ],
+ "qon": [
+  {
+   "id": "qon#0",
+   "pos": "ot",
+   "gloss": "Organizm tomirlarida yurak faoliyati bilan harakatlanib, hujayralarning oziqlanishini va modda almashinuvini ta‘minlovchi qizil rangli suyuqlik"
+  },
+  {
+   "id": "qon#1",
+   "pos": "fe'l",
+   "gloss": "To‘ymoq, qoniqmoq"
+  }
+ ],
+ "qop": [
+  {
+   "id": "qop#0",
+   "pos": "fe'l",
+   "gloss": "Tishlamoq (itga nisbatan)"
+  },
+  {
+   "id": "qop#1",
+   "pos": "ot",
+   "gloss": "Mayda, sochiluvchan narsalarni saqlash, tashish uchun matodan tikib tayyorlangan, xaltadan katta, qanordan kichik buyum"
+  }
+ ],
+ "qor": [
+  {
+   "id": "qor#0",
+   "pos": "ot",
+   "gloss": "Suv zarralarining sovuq ta’sirida birikishi bilan yuzaga keladigan oq par shaklidagi yog‘in"
+  },
+  {
+   "id": "qor#1",
+   "pos": "fe'l",
+   "gloss": "Suyuq, mayda narsalarni bir-biriga aralashtirmoq"
+  }
+ ],
+ "qorakuya": [
+  {
+   "id": "qorakuya#0",
+   "pos": "ot",
+   "gloss": "O‘simlikka (asosan dukkaklilarga) tushadigan zararli zamburug‘ (hosilni qora kukunga aylantirib yuboradi)."
+  },
+  {
+   "id": "qorakuya#1",
+   "pos": "ot",
+   "gloss": "Olov yoqqanda qozon tagida, tutun yo‘llarida paydo bo‘ladigan qurum."
+  }
+ ],
+ "qovoq": [
+  {
+   "id": "qovoq#0",
+   "pos": "ot",
+   "gloss": "Berkitadigan narsa. Terining ko‘z ustini qoplovchi qismi, qosh osti qismi."
+  },
+  {
+   "id": "qovoq#1",
+   "pos": "ot",
+   "gloss": "Palak otib o‘sadigan, shapaloq bargli, hosilining eti qalin, rangi sariq yoki sarg‘ish, urug‘i yapaloq va katta, po‘stlog‘i va shakli turlicha bo‘ladigan, suvda pishirib yoki yog‘da qovurib yeyiladigan poliz o‘simligi"
+  }
+ ],
+ "qovuq": [
+  {
+   "id": "qovuq#0",
+   "pos": "ot",
+   "gloss": "Xalta. Siydik pufagi."
+  },
+  {
+   "id": "qovuq#1",
+   "pos": "ot",
+   "gloss": "Kuydirilgan quruq paxta. Eski. Chaqmoq uchqunidan o‘t oladigan pilik, pilta"
+  }
+ ],
+ "qozon": [
+  {
+   "id": "qozon#0",
+   "pos": "ot",
+   "gloss": "Ovqat pishiriladigan quyma cho‘yan idish"
+  },
+  {
+   "id": "qozon#1",
+   "pos": "fe'l",
+   "gloss": "Qo‘lga kiritmoq, sazovor bo‘lmoq"
+  }
+ ],
+ "qulcha": [
+  {
+   "id": "qulcha#0",
+   "pos": "ot",
+   "gloss": "1. Qul s. kichr.2. Qul bola."
+  },
+  {
+   "id": "qulcha#1",
+   "pos": "ravish",
+   "gloss": "1.ayn. qullarcha. 2.Qulga teng keladigan darajada, qul darajasida."
+  }
+ ],
+ "quloq": [
+  {
+   "id": "quloq#0",
+   "pos": "ot",
+   "gloss": "1. Eshitish organi. 2. Tutqich. 3. Katta ariqdan kichik ariqqa ochilgan yo‘l."
+  },
+  {
+   "id": "quloq#1",
+   "pos": "ot",
+   "gloss": "Kishi kuchidan foydalanib boylik orttiruvchi katta yer egasi; mushtumzo‘r"
+  }
+ ],
+ "qum": [
+  {
+   "id": "qum#0",
+   "pos": "ot",
+   "gloss": "1.Bir-biri bilan birlashmaydigan, mayda zarrachalardan tashkil topgan cho‘kindi tog‘ jinsi (asosan qurilishda va qurilish materiallari ishlab chiqarishda xomashyo sifatida foydalaniladi)"
+  },
+  {
+   "id": "qum#1",
+   "pos": "ravish",
+   "gloss": ": rangi qum o‘chdi (yoki oqardi) shv. ayn. rangi quv o‘chdi q. quv ."
+  }
+ ],
+ "quv": [
+  {
+   "id": "quv#0",
+   "pos": "sifat",
+   "gloss": "Mug‘ombir, ayyor."
+  },
+  {
+   "id": "quv#1",
+   "pos": "ravish",
+   "gloss": "Butunlay."
+  }
+ ],
+ "quymoq": [
+  {
+   "id": "quymoq#0",
+   "pos": "ot",
+   "gloss": "Tuxum, un aralasmasini yog‘da qovurib tayyorlanadigan ovqat"
+  },
+  {
+   "id": "quymoq#1",
+   "pos": "fe'l",
+   "gloss": "Suyuq narsani quyish, to‘kmoq, oqizmoq, solmoq va sh.k."
+  }
+ ],
+ "quyonchiq": [
+  {
+   "id": "quyonchiq#0",
+   "pos": "ot",
+   "gloss": "Son suyagining yon tomonidan boldirga tortilgan pay."
+  },
+  {
+   "id": "quyonchiq#1",
+   "pos": "ot",
+   "gloss": "Tutqanoq"
+  }
+ ],
+ "rasm": [
+  {
+   "id": "rasm#0",
+   "pos": "ot",
+   "gloss": "Odat. Urf-odat, taomil"
+  },
+  {
+   "id": "rasm#1",
+   "pos": "ot",
+   "gloss": "Chizma. Biror predmetning qog‘ozga (yoki boshqa biror narsaga) tushirilgan aksi, shakli, surat."
+  }
+ ],
+ "rasta": [
+  {
+   "id": "rasta#0",
+   "pos": "ot",
+   "gloss": "eskirgan. Bir-biriga ulanib ketgan va bir xil mol bilan savdo qiladigan do‘konlar qatori."
+  },
+  {
+   "id": "rasta#1",
+   "pos": "ot",
+   "gloss": "Qutulmoq. Balog‘atga yetish"
+  }
+ ],
+ "romchi": [
+  {
+   "id": "romchi#0",
+   "pos": "ot",
+   "gloss": "eskirgan. Rom ochuvchi, rom ko‘ruvchi, folbin."
+  },
+  {
+   "id": "romchi#1",
+   "pos": "ot",
+   "gloss": "Rama yasovchi (usta), romsoz"
+  }
+ ],
+ "rondo": [
+  {
+   "id": "rondo#0",
+   "pos": "ot",
+   "gloss": "Dumaloq, yapasqi. Adabiyotshunoslik termini. Har bir bandida ayni bir misra ma'lum tartibda takrorlanadigan she'r turi."
+  },
+  {
+   "id": "rondo#1",
+   "pos": "ot",
+   "gloss": "1. tipografiya termini. Eniga keng, yapasqi shrift. 2. Uchi to‘qmoq pero"
+  }
+ ],
+ "ruh": [
+  {
+   "id": "ruh#0",
+   "pos": "ot",
+   "gloss": "1. Kayfiyat. 2. Psixik holat. 3. Diniy. Arvoh, jon."
+  },
+  {
+   "id": "ruh#1",
+   "pos": "ot",
+   "gloss": "Yumshoq, egiluvchan, oq-ko‘kish tusli metall."
+  }
+ ],
+ "rux": [
+  {
+   "id": "rux#0",
+   "pos": "ot",
+   "gloss": "eskirgan. Bet, yuz."
+  },
+  {
+   "id": "rux#1",
+   "pos": "ot",
+   "gloss": "To‘ra (shaxmat donasining nomi)."
+  }
+ ],
+ "safar": [
+  {
+   "id": "safar#0",
+   "pos": "ot",
+   "gloss": "Uzoq joyga yo‘llanish."
+  },
+  {
+   "id": "safar#1",
+   "pos": "ot",
+   "gloss": "Gal, kelish vaqti."
+  }
+ ],
+ "salla": [
+  {
+   "id": "salla#0",
+   "pos": "ot",
+   "gloss": "eski. Musulmonlarda boshga o‘rab yuriladigan oq yoki sarg‘ish tusli uzun yupqa (dokaga o‘xshash) mato."
+  },
+  {
+   "id": "salla#1",
+   "pos": "ot",
+   "gloss": "O‘rama (tuxumga qorib tayyorlangan yupqa xamirni uzun-uzun kesib, o‘rab turib yoqqa qovurib pishiriladigan ovqat"
+  }
+ ],
+ "sandal": [
+  {
+   "id": "sandal#0",
+   "pos": "ot",
+   "gloss": "Qo‘rdon, manqaldon. Polda maxsus chuqurcha yasab, unga cho‘g‘ solib, to‘g‘ri to‘rt burchakli kursi qo‘yib, ustiga ko‘rpa yopilgan isinish qurilmasi."
+  },
+  {
+   "id": "sandal#1",
+   "pos": "ot",
+   "gloss": "Yuzi yo‘q, taglikning o‘zidan iborat, barmoqlarga tasmalar bilan ilinadigan oyoq kiyimi"
+  }
+ ],
+ "savdo": [
+  {
+   "id": "savdo#0",
+   "pos": "ot",
+   "gloss": "Oldi-sotdi."
+  },
+  {
+   "id": "savdo#1",
+   "pos": "ot",
+   "gloss": "Ehtiros, iztirob"
+  }
+ ],
+ "sazo": [
+  {
+   "id": "sazo#0",
+   "pos": "ot",
+   "gloss": "O‘tinch."
+  },
+  {
+   "id": "sazo#1",
+   "pos": "ot",
+   "gloss": "Ko‘pchilik oldidagi tanbeh, adab"
+  }
+ ],
+ "shag'al": [
+  {
+   "id": "shag'al#0",
+   "pos": "ot",
+   "gloss": ":1.Mayda tosh qatlami yoki uyumi. 2.Qurilish materiali sifatida ishlatiladigan chaqilgan tosh."
+  },
+  {
+   "id": "shag'al#1",
+   "pos": "ravish",
+   "gloss": ":Shag‘al mast folk. Kayfi baland, g‘irt mast."
+  }
+ ],
+ "shaharcha": [
+  {
+   "id": "shaharcha#0",
+   "pos": "ot",
+   "gloss": ": 1 Kichik shahar. 2 Biror jihatdan birlashtan turarjoy va yordamchi binolar guruhi yoki shaharning alohida bir qismi."
+  },
+  {
+   "id": "shaharcha#1",
+   "pos": "ravish",
+   "gloss": ":Shaharliklarga xos."
+  }
+ ],
+ "shakarak": [
+  {
+   "id": "shakarak#0",
+   "pos": "ot",
+   "gloss": "so‘zlash. O‘simlikka tushadigan parazit hasharot, shira"
+  },
+  {
+   "id": "shakarak#1",
+   "pos": "ot",
+   "gloss": "Qovun navlaridan birining nomi."
+  }
+ ],
+ "shama": [
+  {
+   "id": "shama#0",
+   "pos": "ot",
+   "gloss": "Ishlatilgan choy quyqasi."
+  },
+  {
+   "id": "shama#1",
+   "pos": "ot",
+   "gloss": "Hazil qilmoq. Imo-ishora, luqma"
+  }
+ ],
+ "shart": [
+  {
+   "id": "shart#0",
+   "pos": "ot",
+   "gloss": "Bajarilishi, qabul qilinishi lozim deb belgilangan talab."
+  },
+  {
+   "id": "shart#1",
+   "pos": "predikativ so'z",
+   "gloss": "Zarur, lozim."
+  }
+ ],
+ "shashka": [
+  {
+   "id": "shashka#0",
+   "pos": "ot",
+   "gloss": "Oq, qora kataklarga oq, qora dumaloq yassi donalar tikib o‘ynaladigan o‘yin."
+  },
+  {
+   "id": "shashka#1",
+   "pos": "ot",
+   "gloss": "Dumakloq yassi shaklda tayyorlanadigan portlovchi modda"
+  }
+ ],
+ "shim": [
+  {
+   "id": "shim#0",
+   "pos": "ot",
+   "gloss": "Gavdaning beldan past qismiga kiyiladigan ust kiyim"
+  },
+  {
+   "id": "shim#1",
+   "pos": "fe'l",
+   "gloss": "Suyuq holatdagi narsani o‘ziga singdirmoq"
+  }
+ ],
+ "shira": [
+  {
+   "id": "shira#0",
+   "pos": "ot",
+   "gloss": "Mevaga shirinlik xususiyati beruvchi moddalar."
+  },
+  {
+   "id": "shira#1",
+   "pos": "ot",
+   "gloss": "O‘simlikka tushadigan parazit, hasharot, shakarak."
+  }
+ ],
+ "shish": [
+  {
+   "id": "shish#0",
+   "pos": "ot",
+   "gloss": "Organizm to‘qimalarining jarohatlanib qabarib chiqqan yeri"
+  },
+  {
+   "id": "shish#1",
+   "pos": "fe'l",
+   "gloss": "Qabarib chiqmoq, gumbaz shaklida ko‘tarilmoq"
+  }
+ ],
+ "sho'ra": [
+  {
+   "id": "sho'ra#0",
+   "pos": "ot",
+   "gloss": "Bargi oqish tovlanadigan o‘t, olabo‘ta."
+  },
+  {
+   "id": "sho'ra#1",
+   "pos": "ot",
+   "gloss": "Uzum mevasining gulga kelib qolgan holati (oqish tovlanadi)."
+  }
+ ],
+ "shol": [
+  {
+   "id": "shol#0",
+   "pos": "ot",
+   "gloss": "eskirgan. Dag‘al to‘qilgan yung gazlama"
+  },
+  {
+   "id": "shol#1",
+   "pos": "ot",
+   "gloss": "Falaj."
+  }
+ ],
+ "shon": [
+  {
+   "id": "shon#0",
+   "pos": "ot",
+   "gloss": "Sha'n. Izzat-obro‘, mavqe"
+  },
+  {
+   "id": "shon#1",
+   "pos": "ot",
+   "gloss": "Etik qo‘nji qolipi."
+  }
+ ],
+ "shovul": [
+  {
+   "id": "shovul#0",
+   "pos": "ravish",
+   "gloss": "Juda ko‘p, g‘uj-guj; shig‘il."
+  },
+  {
+   "id": "shovul#1",
+   "pos": "ot",
+   "gloss": "Nordon bargli o‘tsimon o‘simlik. Otquloqqa o‘xshash, qora-bug‘doylar oilasiga mansub, bargi mayda, ta’mi nordon, ovqatga ishlatiladigan ko‘p yillik o‘simlik; qo‘ziquloq."
+  }
+ ],
+ "shox": [
+  {
+   "id": "shox#0",
+   "pos": "ot",
+   "gloss": "Daraxt tanasidan yonga o‘sib chiqqan o‘simta"
+  },
+  {
+   "id": "shox#1",
+   "pos": "ot",
+   "gloss": "Muguz."
+  }
+ ],
+ "shtat": [
+  {
+   "id": "shtat#0",
+   "pos": "ot",
+   "gloss": "Davlat. Federativ respublika sostaviga kiruvchi, o‘z-o‘zini boshqarish huquqiga ozmi-ko‘pmi ega bo‘lgan o‘lka, territoriya."
+  },
+  {
+   "id": "shtat#1",
+   "pos": "ot",
+   "gloss": "Joy, makon, biror narsa to‘plangan joy. Biror muassasa, tashkilot xodimlarining lavozimi va maoshi belgilab tasdiqlangan sostavi"
+  }
+ ],
+ "sim": [
+  {
+   "id": "sim#0",
+   "pos": "ot",
+   "gloss": "eskirgan. Kumush."
+  },
+  {
+   "id": "sim#1",
+   "pos": "ot",
+   "gloss": "Metalldan tayyorlanadigan ipsimon buyum"
+  }
+ ],
+ "sinf": [
+  {
+   "id": "sinf#0",
+   "pos": "ot",
+   "gloss": "1. O‘quv yili davomida bir xil programma bo‘yicha ta'lim oladigan o‘quvchilar guruhi. 2. Maktab o‘quvchilari ta'lim oladigan xona"
+  },
+  {
+   "id": "sinf#1",
+   "pos": "ot",
+   "gloss": "Xil, tur, turkum, guruh. Ishlab chiqarish vositalariga munosabatining va boshqa manfaatlarining bir xilligi asosida tarixan tashkil topgan ijtimoiy guruh."
+  }
+ ],
+ "sirka": [
+  {
+   "id": "sirka#0",
+   "pos": "ot",
+   "gloss": "Bit tuxumi."
+  },
+  {
+   "id": "sirka#1",
+   "pos": "ot",
+   "gloss": "Nordon. Uzum sharbati achitqisidan hosil bo‘ladigan nordon tamli suyuqlik"
+  }
+ ],
+ "so'na": [
+  {
+   "id": "so'na#0",
+   "pos": "ot",
+   "gloss": "Hayvonlarning terisi ostiga tuxum qo‘yadigan qo‘sh qanotli hasharot, bo‘ka."
+  },
+  {
+   "id": "so'na#1",
+   "pos": "ot",
+   "gloss": "Suvda yashovchi qushlar, yovvoyi o‘rdak"
+  }
+ ],
+ "so'zan": [
+  {
+   "id": "so'zan#0",
+   "pos": "ot",
+   "gloss": "Igna. Etikdo‘zlikda, yamoqchilikda ishlatiladigan igna."
+  },
+  {
+   "id": "so'zan#1",
+   "pos": "ot",
+   "gloss": "Tikanakli daraxt turlaridan biri – qumloq yerlarda o‘sadigan buta o‘simlik"
+  }
+ ],
+ "sochiq": [
+  {
+   "id": "sochiq#0",
+   "pos": "ot",
+   "gloss": "Yuz-qo‘l, idish-tovoq artish uchun ishlatiladigan mato."
+  },
+  {
+   "id": "sochiq#1",
+   "pos": "ot",
+   "gloss": "To‘yda to‘y sababchisi ustidan sochiladigan shirinlik, tanga-chaqa"
+  }
+ ],
+ "son": [
+  {
+   "id": "son#0",
+   "pos": "ot",
+   "gloss": "Miqdor, adad, oz-ko‘plik."
+  },
+  {
+   "id": "son#1",
+   "pos": "ot",
+   "gloss": "Oyoqning tizzadan yuqori etli, yo‘g‘onlashgan qismi"
+  }
+ ],
+ "stavka": [
+  {
+   "id": "stavka#0",
+   "pos": "ot",
+   "gloss": "moliya termini. Maoshning belgilangan miqdori, soliqning belgilangan normalari."
+  },
+  {
+   "id": "stavka#1",
+   "pos": "ot",
+   "gloss": "harbiy termin. Harbiy boshliq va uning shtabi joylashgan yer"
+  }
+ ],
+ "sud": [
+  {
+   "id": "sud#0",
+   "pos": "ot",
+   "gloss": "1. Grajdanlarning da'volarini hal etish va jinoiy ishlarni ko‘rib, hukm chiqarish bilan shug‘ullanadigan davlat organi. 2. Shu organning yig‘ilishi, kengashi."
+  },
+  {
+   "id": "sud#1",
+   "pos": "ot",
+   "gloss": "Foyda."
+  }
+ ],
+ "sumalak": [
+  {
+   "id": "sumalak#0",
+   "pos": "ot",
+   "gloss": "Undirilgan bug‘doyni tuyib, maxsus usul bilan uzoq pishirib tayyorlanadigan holvaytarsimon ovqat (har yili erta bahorda ko‘p xonadon xotinlari birgalikda tayyorlaydi)."
+  },
+  {
+   "id": "sumalak#1",
+   "pos": "ot",
+   "gloss": "Irib tushayotgan qorning bo‘g‘ot, tarnovlarda konussimon shaklda muzlagan holati."
+  }
+ ],
+ "suzgich": [
+  {
+   "id": "suzgich#0",
+   "pos": "ot",
+   "gloss": "Suyuqlik tarkibidagi qattiq, quyqa narsalarni tutib olish uchun xizmat qiladigan buyum."
+  },
+  {
+   "id": "suzgich#1",
+   "pos": "ot",
+   "gloss": "1. Baliqning suvda suzib yurishini ta'minlovchi organi, qanoti. 2. Qarmoqning suvga cho‘kmay yurishini ta'minlovchi po‘kak."
+  },
+  {
+   "id": "suzgich#2",
+   "pos": "ot",
+   "gloss": "Usti silliq, suvda juda tez suzadigan qo‘ng‘izsimon hasharot"
+  }
+ ],
+ "tabaqa": [
+  {
+   "id": "tabaqa#0",
+   "pos": "ot",
+   "gloss": "Qatlam. Ijtimoiy toifa."
+  },
+  {
+   "id": "tabaqa#1",
+   "pos": "ot",
+   "gloss": "Yopmoq, qoplamoq. Darvoza, eshik, derazaning yopilib-ochiladigan qismi"
+  }
+ ],
+ "taloq": [
+  {
+   "id": "taloq#0",
+   "pos": "ot",
+   "gloss": "eskirgan. Erning xotinidan ajralishi, nikohni buzishi (shariat bo‘yicha)."
+  },
+  {
+   "id": "taloq#1",
+   "pos": "ot",
+   "gloss": "Qorajigar."
+  }
+ ],
+ "tan": [
+  {
+   "id": "tan#0",
+   "pos": "ot",
+   "gloss": "Tana, gavda, badan."
+  },
+  {
+   "id": "tan#1",
+   "pos": "ot",
+   "gloss": "Savdogarlar, sudxo‘rlar nutqida ishlatiladi. Foyda topish uchun oborotga ajratilgan, qarzga berilgan birlamchi pul summasi"
+  }
+ ],
+ "tana": [
+  {
+   "id": "tana#0",
+   "pos": "ot",
+   "gloss": "1. Gavda, badan. 2. Daraxtning shox-butoqlar o‘sib chiqadigan yo‘g‘on qismi."
+  },
+  {
+   "id": "tana#1",
+   "pos": "ot",
+   "gloss": "Ikki yashar urg‘ochi buzoq"
+  }
+ ],
+ "tepki": [
+  {
+   "id": "tepki#0",
+   "pos": "ot",
+   "gloss": "Oyoq bilan berilgan kuchli va keskin zarba."
+  },
+  {
+   "id": "tepki#1",
+   "pos": "ot",
+   "gloss": "Quloq, tomoq oldi bezlarining yallig‘lanishi natijasida voqe bo‘ladigan shish kasalligi (xalq medisinasida go‘yo egizak tuqqan xotin tepsa, tuzalib ketadi deb tushuniladi)."
+  }
+ ],
+ "teri": [
+  {
+   "id": "teri#0",
+   "pos": "ot",
+   "gloss": "1. Kishi va hayvon tanasining ustki qobig‘i. 2. Hayvon terisidan tayyorlangan xom ashyo, charm."
+  },
+  {
+   "id": "teri#1",
+   "pos": "ot",
+   "gloss": "Yupqa yoyilgan xamirni katta-katta kesib, yog‘da qovurib tayyorlangan ovqat"
+  }
+ ],
+ "termit": [
+  {
+   "id": "termit#0",
+   "pos": "ot",
+   "gloss": "Daraxt kemiruvchi. Zoologiya termini. Issiq mamlakatlarda yashovchi qir chumolisi (daraxt tanasini kemiruvchi g‘oyat zararli parda qanotli hasharot)."
+  },
+  {
+   "id": "termit#1",
+   "pos": "ot",
+   "gloss": "Issiqlik, harorat. Texnika termini. Alyuminiy kukuni bilan metall oksidi aralashmasi (yonganda juda yuqori temperatura hosil bo‘ladi, bundan texnikada foydalaniladi)."
+  }
+ ],
+ "tiqin": [
+  {
+   "id": "tiqin#0",
+   "pos": "ot",
+   "gloss": "eskirgan. Biror doira shaklidagi teshikni bekitishda ishlatiladigan buyum."
+  },
+  {
+   "id": "tiqin#1",
+   "pos": "sifat",
+   "gloss": "Liq to‘la, tirband."
+  }
+ ],
+ "tir": [
+  {
+   "id": "tir#0",
+   "pos": "ot",
+   "gloss": "Yengil qurollardan otish mashqlari o‘tkaziladigan bino, joy."
+  },
+  {
+   "id": "tir#1",
+   "pos": "ot",
+   "gloss": "eskirgan. Kamon o‘qi"
+  }
+ ],
+ "tirnoqcha": [
+  {
+   "id": "tirnoqcha#0",
+   "pos": "ravish",
+   "gloss": "Ozgina, jinday. ."
+  },
+  {
+   "id": "tirnoqcha#1",
+   "pos": "ot",
+   "gloss": "Tirnoq s. kichr."
+  }
+ ],
+ "tish": [
+  {
+   "id": "tish#0",
+   "pos": "ot",
+   "gloss": "Milklarga qadalgan ma'lum tuzilishli suyakchalar (tishlash organi), dandon."
+  },
+  {
+   "id": "tish#1",
+   "pos": "ot",
+   "gloss": "so‘zlash. Ichning aksi bo‘lgan joy, tashqari"
+  }
+ ],
+ "to'la": [
+  {
+   "id": "to'la#0",
+   "pos": "sifat",
+   "gloss": "Ichini, sathini batamom egallagan semiz"
+  },
+  {
+   "id": "to'la#1",
+   "pos": "fe'l",
+   "gloss": "Nimaningdir evaziga pul bermoq"
+  }
+ ],
+ "to'r": [
+  {
+   "id": "to'r#0",
+   "pos": "ot",
+   "gloss": "Yirik to‘qilgan mato."
+  },
+  {
+   "id": "to'r#1",
+   "pos": "ot",
+   "gloss": "Narigi, yuqori tomon"
+  }
+ ],
+ "to'y": [
+  {
+   "id": "to'y#0",
+   "pos": "ot",
+   "gloss": "Bayram, marosim, ko‘p odam to‘planadigan tantana"
+  },
+  {
+   "id": "to'y#1",
+   "pos": "fe'l",
+   "gloss": "Qoniqib ovqat moq, ovqat yish istagini qondirmoq"
+  }
+ ],
+ "tob": [
+  {
+   "id": "tob#0",
+   "pos": "ot",
+   "gloss": "Kuch-quvvat, mador."
+  },
+  {
+   "id": "tob#1",
+   "pos": "ot",
+   "gloss": "Daqiqa, on"
+  }
+ ],
+ "tomoq": [
+  {
+   "id": "tomoq#0",
+   "pos": "ot",
+   "gloss": "eskirgan. Ovqat, taom."
+  },
+  {
+   "id": "tomoq#1",
+   "pos": "ot",
+   "gloss": "Qizilo‘ngach bilan kekirdak boshlanadigan yer, bo‘g‘iz."
+  }
+ ],
+ "tong": [
+  {
+   "id": "tong#0",
+   "pos": "ot",
+   "gloss": "Sutkaning quyosh chiqadigan payti, ufq oqara boshlagan payt."
+  },
+  {
+   "id": "tong#1",
+   "pos": "ot",
+   "gloss": "Hayrat"
+  }
+ ],
+ "topqir": [
+  {
+   "id": "topqir#0",
+   "pos": "sifat",
+   "gloss": "Tez, darrov topadigan, fah-mi o‘tkir; topag‘on."
+  },
+  {
+   "id": "topqir#1",
+   "pos": "ot",
+   "gloss": "1 Navbatdagi guruh, turkum.Tez, darrov topadigan, fah-mi o‘tkir; topag‘on. Marta, karra."
+  }
+ ],
+ "toq": [
+  {
+   "id": "toq#0",
+   "pos": "ot",
+   "gloss": "eskirgan. Darvoza, binoning ustki qismida baland qilib yarim doira shaklida ishlangan joy, gumbaz."
+  },
+  {
+   "id": "toq#1",
+   "pos": "sifat",
+   "gloss": "Yakka, nojuft."
+  },
+  {
+   "id": "toq#2",
+   "pos": "fe'l",
+   "gloss": "toqati toq bo‘lmoq, toqatini toq qilmoq. Sabr-chidami tugamoq"
+  }
+ ],
+ "tovon": [
+  {
+   "id": "tovon#0",
+   "pos": "ot",
+   "gloss": "Evaziga beriladigan narsa"
+  },
+  {
+   "id": "tovon#1",
+   "pos": "ot",
+   "gloss": "Oyoq tagining orqa qismi."
+  }
+ ],
+ "tropik": [
+  {
+   "id": "tropik#0",
+   "pos": "sifat",
+   "gloss": "Tropiklarga oid, Yer shari-ning eng issiq mintaqasiga, tropiklarga xos bo‘lgan, shu yerda bo‘ladigan, joylashgan"
+  },
+  {
+   "id": "tropik#1",
+   "pos": "ot",
+   "gloss": "burilishli, aylanishli. 1 Yer yuzasidan ekvatordan 23° 27' shimolda yoki 23°27' janubda unta parallel ravishda o‘tkazilgan ikki fara-ziy doiraviy chiziqning har biri; mador. .2 Shu ikki chiziq o‘rtasida, ekvatorning ikki tomonida joylashgan eng issiq min-taqa."
+  }
+ ],
+ "tug'": [
+  {
+   "id": "tug'#0",
+   "pos": "fe'l",
+   "gloss": "Bola ko‘rmoq"
+  },
+  {
+   "id": "tug'#1",
+   "pos": "ot",
+   "gloss": "Musulmonlarda bayroq o‘rnini bosuvchi narsa"
+  }
+ ],
+ "turp": [
+  {
+   "id": "turp#0",
+   "pos": "ot",
+   "gloss": "Hosili ko‘kishroq bo‘lib, pishirmay ovqatga (palovga) qo‘shib yeyiladigan sabzavot."
+  },
+  {
+   "id": "turp#1",
+   "pos": "ot",
+   "gloss": "Mevaning siqib, sharbati olingandan keyin qoladigan to‘poni"
+  }
+ ],
+ "tut": [
+  {
+   "id": "tut#0",
+   "pos": "fe'l",
+   "gloss": "Ushlamoq"
+  },
+  {
+   "id": "tut#1",
+   "pos": "ot",
+   "gloss": "Bargi ipak qurtiga ovqat bo‘ladigan daraxt, shu daraxt mevasi"
+  }
+ ],
+ "tutash": [
+  {
+   "id": "tutash#0",
+   "pos": "sifat",
+   "gloss": "Bir-biriga ulanib ketgan"
+  },
+  {
+   "id": "tutash#1",
+   "pos": "fe'l",
+   "gloss": "Bir-biriga ulanib, birlashib ketmoq"
+  }
+ ],
+ "universal": [
+  {
+   "id": "universal#0",
+   "pos": "sifat",
+   "gloss": "umu-miy, keng qamrovli, ko‘p tomonlama. 1 Ko‘p yoki hamma narsani o‘z ichiga qamrab olgan; har taraflama. Bir necha xil ish-ni bajara oladigan traktor. Bir necha xil ishni bajarishga mos-langan."
+  },
+  {
+   "id": "universal#1",
+   "pos": "ot",
+   "gloss": "Bir necha xil ish-ni bajara oladigan traktor."
+  }
+ ],
+ "ura": [
+  {
+   "id": "ura#0",
+   "pos": "ravish",
+   "gloss": "Urmoq fl. rvdsh."
+  },
+  {
+   "id": "ura#1",
+   "pos": "undov so'z",
+   "gloss": "Hu-jum qilayotgan jangchilarning jangovar nidosi; ko‘garinki ruhbilan ma’qullash yoki xursandlikni ifodalovchi nido, xitob."
+  }
+ ],
+ "ustun": [
+  {
+   "id": "ustun#0",
+   "pos": "ot",
+   "gloss": "Imoratda tik o‘rnatiladigan tayanch yog‘och."
+  },
+  {
+   "id": "ustun#1",
+   "pos": "sifat",
+   "gloss": "Yuqori, baland"
+  }
+ ],
+ "uy": [
+  {
+   "id": "uy#0",
+   "pos": "ot",
+   "gloss": "Kishi yashaydigan bino"
+  },
+  {
+   "id": "uy#1",
+   "pos": "fe'l",
+   "gloss": "Ustma-ust qo‘yib, bir rga to‘plamoq"
+  }
+ ],
+ "uzel": [
+  {
+   "id": "uzel#0",
+   "pos": "ot",
+   "gloss": "Nimalarningdir tutashgan, kesishgan, jamlangan punkti (joyi)."
+  },
+  {
+   "id": "uzel#1",
+   "pos": "ot",
+   "gloss": "dengizchilik termini. Kema bir soatda bosib o‘tadigan masofa (dengiz milyasi) asosida belgilanadigan tezlik o‘lchovi (1,87 kilometrga to‘g‘ri keladi)"
+  }
+ ],
+ "varaqlamooq": [
+  {
+   "id": "varaqlamooq#0",
+   "pos": "fe'l",
+   "gloss": "Kitob, daftar va sh. k. ning varaqdarini birma-bir ochmoq. 2 ko‘chma Tarix, hayot varaklarini xayol-dan (nazardan) o‘tkazmoq."
+  },
+  {
+   "id": "varaqlamooq#1",
+   "pos": "fe'l",
+   "gloss": "Varaq-varaq, baqir-buqir ovoz chiqarmoq (qaynayotgan yoki oqa-yotgan suyuqlik haqida)."
+  }
+ ],
+ "xala": [
+  {
+   "id": "xala#0",
+   "pos": "ot",
+   "gloss": "hayvonlarni niqtab yurgizish uchun ishlatiladigan uchli tayoqcha"
+  },
+  {
+   "id": "xala#1",
+   "pos": "ot",
+   "gloss": "ichki dard, kasallik. Sanchiq, qattiq og‘riq."
+  }
+ ],
+ "xasm": [
+  {
+   "id": "xasm#0",
+   "pos": "ot",
+   "gloss": "dushman; muxolif. Raqib, g‘anim, dushman."
+  },
+  {
+   "id": "xasm#1",
+   "pos": "ot",
+   "gloss": "ushlab, chegirib qolish, chegirma. Birovning ixtiyoridagi narsa yoki kishi."
+  }
+ ],
+ "xasva": [
+  {
+   "id": "xasva#0",
+   "pos": "ot",
+   "gloss": "G‘alla o‘simliklariga za-rar keltiruvchi hasharot, o‘simlik qandala-si."
+  },
+  {
+   "id": "xasva#1",
+   "pos": "ot",
+   "gloss": "Xasmol"
+  }
+ ],
+ "xol": [
+  {
+   "id": "xol#0",
+   "pos": "ot",
+   "gloss": "meng, xol. 1 Badanda, teri ustida bo‘ladigan tug‘ma dog‘ yoki bo‘rg‘ma.2 tib. Terining tug‘ma nuqsonlaridan biri.3 Domino, pichoqdastasi va sh.k. ga o‘yil-gan yoki qadalgan belgi; bezak uchun qilingan ko‘z va sh.k.4 ko‘chma Biror narsaning eng muhim. chi-royli joyi; latofat, go‘zallik, husn. Far-g‘ona — O‘zbekistonning xoli, husni. Shuxrat, Shinelli yillar."
+  },
+  {
+   "id": "xol#1",
+   "pos": "ot",
+   "gloss": "Ayollarning peshona va chakkaga taqadigan bezagi, zargarlik buyumi."
+  }
+ ],
+ "xonim": [
+  {
+   "id": "xonim#0",
+   "pos": "ot",
+   "gloss": "1 Ayollarga xurmat yuzasidan murojaat qilganda qo‘llanadigan so‘z. 2 Hurmat yuzasidan ayollar ismiga qo‘-shib aytiladi.3 s.t. Go‘zal, barno ayol; xushbichim ju-von."
+  },
+  {
+   "id": "xonim#1",
+   "pos": "ot",
+   "gloss": "Xamir orasiga qiyma so-lib, qasqonda pishiriladigan ovqat."
+  }
+ ],
+ "xor": [
+  {
+   "id": "xor#0",
+   "pos": "sifat",
+   "gloss": "haqir; bechora, bad-baxt. 1 Bee’tibor; kamsitilgan, tahqirlangan.2 Nochor ahvolga tushgan; g‘oyat qashshoq. 3 Beqadr, qimmati tushgan."
+  },
+  {
+   "id": "xor#1",
+   "pos": "ot",
+   "gloss": "davra o‘yin qo‘shi-g‘i 1 Vokal ashulalarni birgalikda ijro etuvchi, 12 kishidan ortiq bo‘lgan ashu-lachilar jamoasi. 2. Shunday jamoa ijrosi uchun yozilgan ko‘p ovozli musiqa asari."
+  }
+ ],
+ "xrom": [
+  {
+   "id": "xrom#0",
+   "pos": "ot",
+   "gloss": "Rang, bo‘yoq. Och kul rang (kumush rang) qattiq ximik element (mineral); qattiq qotishmalar tayyorlashda, boshqa metallarni zirhlashda ishlatiladi."
+  },
+  {
+   "id": "xrom#1",
+   "pos": "ot",
+   "gloss": "Rang, bo‘yoq. Xrom tuzlari bilan ishlov berilgan yumshoq yupqa teri (bunday charmning o‘ngida to‘rsimon jilosi bo‘lib, asosan oyoq kiyimlari tikishda ishlatiladi)."
+  }
+ ],
+ "yara": [
+  {
+   "id": "yara#0",
+   "pos": "ot",
+   "gloss": "Chiqiq, jarohat"
+  },
+  {
+   "id": "yara#1",
+   "pos": "fe'l",
+   "gloss": "Kerak bo‘lib qolmoq, asqotmoq"
+  }
+ ],
+ "yem": [
+  {
+   "id": "yem#0",
+   "pos": "ot",
+   "gloss": "Hayvonlarga beriladigan ozuqa don"
+  },
+  {
+   "id": "yem#1",
+   "pos": "ot",
+   "gloss": "Temiratkiga o‘xshash kasallik"
+  }
+ ],
+ "yeng": [
+  {
+   "id": "yeng#0",
+   "pos": "ot",
+   "gloss": "Kiyimning qo‘lini qoplab turuvchi qismi"
+  },
+  {
+   "id": "yeng#1",
+   "pos": "fe'l",
+   "gloss": "G‘olib kelmoq, zo‘r chiqmoq, ustun kelmoq"
+  }
+ ],
+ "yigitcha": [
+  {
+   "id": "yigitcha#0",
+   "pos": "ot",
+   "gloss": "1.Yosh yigit, o‘smir, o‘spirin. 2.O‘ziga nisbatan yoshi kichik yigitga, o‘smirga murojaat qilishda qo‘llanadi."
+  },
+  {
+   "id": "yigitcha#1",
+   "pos": "ravish",
+   "gloss": "Yigit singari, yigitga xos, yigitdek; mardona. ."
+  }
+ ],
+ "yilqichi": [
+  {
+   "id": "yilqichi#0",
+   "pos": "ot",
+   "gloss": "Yilqiga qarovchi, yilqichilik bilan shug‘ullanuvchi kishi."
+  },
+  {
+   "id": "yilqichi#1",
+   "pos": "ot",
+   "gloss": "Loyxo‘raklar oilasiga mansub qushlardan birining nomi (sahro, cho‘llarda yashab, hasharot va mayda kemiruvchilar bilan oziqlanadi)."
+  }
+ ],
+ "yo'sin": [
+  {
+   "id": "yo'sin#0",
+   "pos": "ot",
+   "gloss": "Tartib, taxlit."
+  },
+  {
+   "id": "yo'sin#1",
+   "pos": "ot",
+   "gloss": "Zax yerda tosh, daraxt ustida paydo bo‘ladigan ildizsiz mayda o‘simlik."
+  }
+ ],
+ "yog'": [
+  {
+   "id": "yog'#0",
+   "pos": "ot",
+   "gloss": "Hayvon organizmining moy to‘qimalari, o‘simliklardan olinadigan shunday mahsulot"
+  },
+  {
+   "id": "yog'#1",
+   "pos": "fe'l",
+   "gloss": "Atmosferadan yerga tomchi, zarra holatida uzluksiz tushmoq"
+  }
+ ],
+ "yon": [
+  {
+   "id": "yon#0",
+   "pos": "ot",
+   "gloss": "Predmetning chap yoki o‘ng tomoni"
+  },
+  {
+   "id": "yon#1",
+   "pos": "fe'l",
+   "gloss": "O‘t olmoq"
+  }
+ ],
+ "yoqmoq": [
+  {
+   "id": "yoqmoq#0",
+   "pos": "fe'l",
+   "gloss": "1 Ma’qul bo‘lmoq; did, xo-hish, ko‘ngilga to‘g‘ri kelmoq. 2 Mijozga to‘g‘ri kelmoq."
+  },
+  {
+   "id": "yoqmoq#1",
+   "pos": "fe'l",
+   "gloss": "1. Yondirib, o‘t, alanga hosil qilmoq, yondirmoq; kuydirmoq. 2 Hyp, yolqin hosil qilmoq, yoritmoq. 3 O‘t, olov yordamida qizdirmoq, isit-moq. 4 Qizdirib harakatga keltirmoq; o‘t ol-dirmoq."
+  }
+ ],
+ "yoqut": [
+  {
+   "id": "yoqut#0",
+   "pos": "ot",
+   "gloss": "Qizil tusda tovlanuvchi qimmatbaho mineral tosh"
+  },
+  {
+   "id": "yoqut#1",
+   "pos": "ot",
+   "gloss": "xalq nomi. Shu xalqqa mansub kishi"
+  }
+ ],
+ "yor": [
+  {
+   "id": "yor#0",
+   "pos": "ot",
+   "gloss": "Mahbuba, ma’shuqa"
+  },
+  {
+   "id": "yor#1",
+   "pos": "fe'l",
+   "gloss": "Qismlarga ajratmoq"
+  }
+ ],
+ "yoy": [
+  {
+   "id": "yoy#0",
+   "pos": "ot",
+   "gloss": "Nayza otish quroli, kamon"
+  },
+  {
+   "id": "yoy#1",
+   "pos": "fe'l",
+   "gloss": "Ochiq holatga keltirmoq"
+  }
+ ],
+ "yugan": [
+  {
+   "id": "yugan#0",
+   "pos": "ot",
+   "gloss": "Ot, eshak kabi uy hayvonlari-ni boshqarish uchun ular boshiga soli-nadigan, suvliq, tizgin va qayish tas-malardan yasalgan abzal."
+  },
+  {
+   "id": "yugan#1",
+   "pos": "ot",
+   "gloss": "Guli sariq, baland o‘sadigan ko‘p yillik o‘t."
+  }
+ ],
+ "yupiter": [
+  {
+   "id": "yupiter#0",
+   "pos": "ot",
+   "gloss": "qadimgi Rim mifologiyasida: oliy ma’bud, bosh xudo. (Yu — katta) astr. Quyosh sistemasidagi eng katta, Quyoshdan uzoqligi bo‘yicha beshinchi sayyora; Mushtariy."
+  },
+  {
+   "id": "yupiter#1",
+   "pos": "ot",
+   "gloss": "Kinoga olish mahalida ishlatiladigan juda kuchli elektr yorituv-chi asboblarning umumiy nomi."
+  }
+ ],
+ "zang": [
+  {
+   "id": "zang#0",
+   "pos": "ot",
+   "gloss": "Temir sathining havo bilan oksidlanishi natijasida hosil bo‘ladigan (emirilish) moddasi."
+  },
+  {
+   "id": "zang#1",
+   "pos": "ot",
+   "gloss": "еskirgan. Jarang ovozi chiqaradigan temir buyum"
+  },
+  {
+   "id": "zang#2",
+   "pos": "ot",
+   "gloss": "Tok novdasining yo‘g‘on, qattiq qismi."
+  }
+ ]
+}
