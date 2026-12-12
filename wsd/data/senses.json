@@ -134,6 +134,18 @@
    "gloss": "Shartnoma asosida bajariladigan; ishbay."
   }
  ],
+ "aksiya": [
+  {
+   "id": "aksiya#0",
+   "pos": "ot",
+   "gloss": "Aksiyadorlik jamiyati chiqargan qimmatbaho qog‘oz."
+  },
+  {
+   "id": "aksiya#1",
+   "pos": "ot",
+   "gloss": "Biror maqsadga erishish uchun qilinadigan sh, harakat."
+  }
+ ],
  "alam": [
   {
    "id": "alam#0",
@@ -410,12 +422,12 @@
   {
    "id": "birlik#1",
    "pos": "ot",
-   "gloss": "Hamjihatlik. Birlashish, ittifoq, hamjihatlik"
+   "gloss": "1.Bir turdagi miqdorlarni o‘zaro baholash uchun qabul qilingan o‘lchov. 2. Til qurilishiga, nutqqa xos asosiy hodisalar"
   },
   {
    "id": "birlik#2",
    "pos": "ot",
-   "gloss": "1.Bir turdagi miqdorlarni o‘zaro baholash uchun qabul qilingan o‘lchov. 2. Til qurilishiga, nutqqa xos asosiy hodisalar"
+   "gloss": "Hamjihatlik. Birlashish, ittifoq, hamjihatlik"
   }
  ],
  "bitishmoq": [
@@ -452,6 +464,18 @@
    "id": "biy#1",
    "pos": "ot",
    "gloss": "eskirgan. Urug‘-qabila boshlig‘i"
+  }
+ ],
+ "blok": [
+  {
+   "id": "blok#0",
+   "pos": "ot",
+   "gloss": "1 Ayrim davlatlar, partiyalar, tashkilotlar yoki kishilar guruhining biror umumiy maqsad yo‘lida birgalikda harakat qilish uchun doimiy yoki vaqtinchalik tuzilgan tti-foqi; koalitsiya."
+  },
+  {
+   "id": "blok#1",
+   "pos": "ot",
+   "gloss": "4 tex. Mexanizm, nshoot va sh. k. ning bir necha bir xil qismlarini o‘ziga birik-tirgan yirik qismi. Biror narsaning bir o‘rami."
   }
  ],
  "bo'g'ma": [
@@ -889,12 +913,12 @@
   {
    "id": "davlat#0",
    "pos": "ot",
-   "gloss": "Hokimiyat. Boylik, mol-mulk, dunyo"
+   "gloss": "Mamlakatning mavjud tuzumini muhofaza qiluvchi siyosiy tashkilot, shunday tashkilotga ega mamlakat"
   },
   {
    "id": "davlat#1",
    "pos": "ot",
-   "gloss": "Mamlakatning mavjud tuzumini muhofaza qiluvchi siyosiy tashkilot, shunday tashkilotga ega mamlakat"
+   "gloss": "Hokimiyat. Boylik, mol-mulk, dunyo"
   }
  ],
  "daydi": [
@@ -913,17 +937,17 @@
   {
    "id": "devon#0",
    "pos": "ot",
-   "gloss": "eskirgan. Yumshoq so‘ri. Divan (bu so‘z shu shaklida rus tilidan yangidan o‘zlashgan)"
+   "gloss": "eski. Xon (amir) saroyi qoshidagi mahkama, shu mahkama ahli"
   },
   {
    "id": "devon#1",
    "pos": "ot",
-   "gloss": "To‘plam, majmua. Qofiyaning alifbo tartibi asosida tuzilgan she'rlar to‘plami"
+   "gloss": "eskirgan. Yumshoq so‘ri. Divan (bu so‘z shu shaklida rus tilidan yangidan o‘zlashgan)"
   },
   {
    "id": "devon#2",
    "pos": "ot",
-   "gloss": "eski. Xon (amir) saroyi qoshidagi mahkama, shu mahkama ahli"
+   "gloss": "To‘plam, majmua. Qofiyaning alifbo tartibi asosida tuzilgan she'rlar to‘plami"
   }
  ],
  "do'l": [
@@ -966,12 +990,12 @@
   {
    "id": "dunyo#0",
    "pos": "ot",
-   "gloss": "Boylik, mol-mulk, davlat"
+   "gloss": "1. Olam, koinot. 2. Yer yuzi, jahon. 3. Diniy. Hayotning ikki ko‘rinishidan biri"
   },
   {
    "id": "dunyo#1",
    "pos": "ot",
-   "gloss": "1. Olam, koinot. 2. Yer yuzi, jahon. 3. Diniy. Hayotning ikki ko‘rinishidan biri"
+   "gloss": "Boylik, mol-mulk, davlat"
   }
  ],
  "efir": [
@@ -1364,18 +1388,18 @@
  "joy": [
   {
    "id": "joy#0",
-   "pos": "ravish",
-   "gloss": "Bafurja, bamaylixotir,kech,kiyin,aniq."
+   "pos": "ot",
+   "gloss": "Makon, manzil. 1.Biror kimsa yoki narsa ishg‘ol qilib turgan joy, o‘rin.2.Malum bir voqea-hodisa ro‘y bergan yer, ish-harakat, jarayon o‘rni. 3.Yer yuzining, fazoning belgili joyi"
   },
   {
    "id": "joy#1",
    "pos": "ravish",
-   "gloss": "makon, manzil. 1 Bi-ror kimsa yoki narsa ishg‘ol qilib turgan yer, yuza, fazo; o‘rin, makon. 2 Ma’lum bir voqea-hodisa ro‘y bergan yer; ish-harakat, jarayon o‘rni. 3 Ma’lum bir narsa yoki ish-harakat uchun eng qulay, mos yer, o‘rin. 4 Yer yuzining, fazoning belgili, en-pop xususiyati bilan ajralib turadigan yeri, nuqtasi. 5 Geografik yoki ma’muriy xudud; taraf, tomon, o‘lka; yurt. 6 Biror narsaning ayrim qismi, yeri, bo‘lagi. 7 Badiiy asar, musiqa va sh. k. ning en-pop kerakli, qiziqarli yeri, o‘rni.8 Gap, ish, xatti-xarakat yoki belgi-larning shaxsiy baho berish uchun asos, das-tak bo‘ladigan yeri, o‘rni. 9 Yashash, hayot kechirish, yotish-turish uchun xizmat qiladigan yer; uy-joy, hovli-joy, boshpana. 10 O‘tirish yoki yotish uchun qilingan, solingan, to‘shalgan o‘rin; o‘rindiq. 11 Meros sifatida qolgan, biror kim-saga tegishli yer-mulk, hovli-joy. 12 Ish, xizmat, vazifa, o‘rin. 13 Oila, xonadon."
+   "gloss": "Bafurja, bamaylixotir,kech,kiyin,aniq."
   },
   {
    "id": "joy#2",
-   "pos": "ot",
-   "gloss": "Makon, manzil. 1.Biror kimsa yoki narsa ishg‘ol qilib turgan joy, o‘rin.2.Malum bir voqea-hodisa ro‘y bergan yer, ish-harakat, jarayon o‘rni. 3.Yer yuzining, fazoning belgili joyi"
+   "pos": "ravish",
+   "gloss": "makon, manzil. 1 Bi-ror kimsa yoki narsa ishg‘ol qilib turgan yer, yuza, fazo; o‘rin, makon. 2 Ma’lum bir voqea-hodisa ro‘y bergan yer; ish-harakat, jarayon o‘rni. 3 Ma’lum bir narsa yoki ish-harakat uchun eng qulay, mos yer, o‘rin. 4 Yer yuzining, fazoning belgili, en-pop xususiyati bilan ajralib turadigan yeri, nuqtasi. 5 Geografik yoki ma’muriy xudud; taraf, tomon, o‘lka; yurt. 6 Biror narsaning ayrim qismi, yeri, bo‘lagi. 7 Badiiy asar, musiqa va sh. k. ning en-pop kerakli, qiziqarli yeri, o‘rni.8 Gap, ish, xatti-xarakat yoki belgi-larning shaxsiy baho berish uchun asos, das-tak bo‘ladigan yeri, o‘rni. 9 Yashash, hayot kechirish, yotish-turish uchun xizmat qiladigan yer; uy-joy, hovli-joy, boshpana. 10 O‘tirish yoki yotish uchun qilingan, solingan, to‘shalgan o‘rin; o‘rindiq. 11 Meros sifatida qolgan, biror kim-saga tegishli yer-mulk, hovli-joy. 12 Ish, xizmat, vazifa, o‘rin. 13 Oila, xonadon."
   }
  ],
  "kadet": [
@@ -1942,12 +1966,12 @@
   {
    "id": "ombor#0",
    "pos": "ot",
-   "gloss": "Devor tagidan o‘tadigan suv yo‘li"
+   "gloss": "Yig‘moq, to‘ldirmoq. Turli narsalar ma'lum tartibda saqlanadigan xona, bino."
   },
   {
    "id": "ombor#1",
    "pos": "ot",
-   "gloss": "Yig‘moq, to‘ldirmoq. Turli narsalar ma'lum tartibda saqlanadigan xona, bino."
+   "gloss": "Devor tagidan o‘tadigan suv yo‘li"
   }
  ],
  "oqibat": [
@@ -2079,12 +2103,12 @@
   {
    "id": "partiya#0",
    "pos": "ot",
-   "gloss": "1. Bir yo‘la jo‘natilgan yoki qabul qilib olingan tovarlar. 2. Tugal o‘yin"
+   "gloss": "Guruh, bo‘lim. Biror sinfning siyosiy tashkilotga uyushgan ilg‘or qismi."
   },
   {
    "id": "partiya#1",
    "pos": "ot",
-   "gloss": "Guruh, bo‘lim. Biror sinfning siyosiy tashkilotga uyushgan ilg‘or qismi."
+   "gloss": "1. Bir yo‘la jo‘natilgan yoki qabul qilib olingan tovarlar. 2. Tugal o‘yin"
   }
  ],
  "pashmak": [
@@ -2204,12 +2228,12 @@
   {
    "id": "pul#0",
    "pos": "ot",
-   "gloss": "Ko‘prik. (105 b.)"
+   "gloss": "1. Oqcha. 2. Eskirgan. Yarim tiyin."
   },
   {
    "id": "pul#1",
    "pos": "ot",
-   "gloss": "1. Oqcha. 2. Eskirgan. Yarim tiyin."
+   "gloss": "Ko‘prik. (105 b.)"
   }
  ],
  "qadoq": [
@@ -2663,12 +2687,12 @@
   {
    "id": "safar#0",
    "pos": "ot",
-   "gloss": "Gal, kelish vaqti."
+   "gloss": "Uzoq joyga yo‘llanish."
   },
   {
    "id": "safar#1",
    "pos": "ot",
-   "gloss": "Uzoq joyga yo‘llanish."
+   "gloss": "Gal, kelish vaqti."
   }
  ],
  "salla": [
@@ -2765,6 +2789,18 @@
    "id": "shama#1",
    "pos": "ot",
    "gloss": "Hazil qilmoq. Imo-ishora, luqma"
+  }
+ ],
+ "shart": [
+  {
+   "id": "shart#0",
+   "pos": "ot",
+   "gloss": "Bajarilishi, qabul qilinishi lozim deb belgilangan talab."
+  },
+  {
+   "id": "shart#1",
+   "pos": "predikativ so'z",
+   "gloss": "Zarur, lozim."
   }
  ],
  "shashka": [
@@ -3356,13 +3392,13 @@
  "ustun": [
   {
    "id": "ustun#0",
-   "pos": "sifat",
-   "gloss": "Yuqori, baland"
+   "pos": "ot",
+   "gloss": "Imoratda tik o‘rnatiladigan tayanch yog‘och."
   },
   {
    "id": "ustun#1",
-   "pos": "ot",
-   "gloss": "Imoratda tik o‘rnatiladigan tayanch yog‘och."
+   "pos": "sifat",
+   "gloss": "Yuqori, baland"
   }
  ],
  "uy": [
@@ -3572,13 +3608,13 @@
  "yon": [
   {
    "id": "yon#0",
-   "pos": "fe'l",
-   "gloss": "O‘t olmoq"
+   "pos": "ot",
+   "gloss": "Predmetning chap yoki o‘ng tomoni"
   },
   {
    "id": "yon#1",
-   "pos": "ot",
-   "gloss": "Predmetning chap yoki o‘ng tomoni"
+   "pos": "fe'l",
+   "gloss": "O‘t olmoq"
   }
  ],
  "yoqmoq": [

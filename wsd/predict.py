@@ -11,8 +11,8 @@ import sys
 import torch
 
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
-from train import GlossScorer, make_pairs  # noqa: E402
-from prepare_data import norm_apos  # noqa: E402
+from train import SenseModel, prepare, tokenize  # noqa: E402
+from textutil import norm_apos  # noqa: E402
 from transformers import AutoTokenizer  # noqa: E402
 
 
@@ -38,19 +38,28 @@ class Disambiguator:
         self.lex = json.load(open(lex_path, encoding="utf-8"))
         meta = json.load(open(f"{model_dir}/meta.json", encoding="utf-8"))
         self.max_len = meta["max_len"]
+        self.sense_ids = meta["sense_ids"]
+        self.sid2i = {s: i for i, s in enumerate(self.sense_ids)}
         self.tok = AutoTokenizer.from_pretrained(model_dir)
-        self.model = GlossScorer(meta["base_model"])
+        self.model = SenseModel(meta["base_model"], len(self.sense_ids))
         self.model.load_state_dict(torch.load(f"{model_dir}/model.pt", map_location="cpu"))
         self.model.eval()
+        self.gloss = {s["id"]: s for v in self.lex.values() for s in v}
 
     @torch.no_grad()
     def __call__(self, sentence):
         out = []
-        for surface, word, pos in find_homonyms(sentence, self.lex):
-            enc, _ = make_pairs(self.tok, [(word, sentence)], self.lex, self.max_len)
-            p = torch.softmax(self.model(enc), -1)
+        for surface, word, _ in find_homonyms(sentence, self.lex):
+            cands = [self.sid2i[s["id"]] for s in self.lex[word] if s["id"] in self.sid2i]
+            if len(cands) < 2:
+                continue
+            texts, spans = prepare([word], [sentence])
+            enc, mask = tokenize(self.tok, texts, spans, self.max_len)
+            cm = torch.zeros(1, len(self.sense_ids), dtype=torch.bool)
+            cm[0, cands] = True
+            p = torch.softmax(self.model(enc, mask, cm), -1)[0]
             top = int(p.argmax())
-            g = self.lex[word][top]
+            g = self.gloss[self.sense_ids[top]]
             out.append({"so'z": surface, "omonim": word, "so'z_turkumi": g["pos"],
                         "ma'no": g["gloss"], "ishonch": round(float(p[top]), 3)})
         return out

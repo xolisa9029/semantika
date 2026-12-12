@@ -31,7 +31,9 @@ def local_window(sent, t, k=8):
     return ("… " if lo > 0 else "") + txt + (" …" if hi < len(toks) else "")
 
 
-def senses_of(om, w):
+def senses_of(om, w, lex=None):
+    if lex and w in lex:      # datasetdagi tozalangan ma'nolar (id lar mos tushishi uchun)
+        return [(x["pos"], x["gloss"]) for x in lex[w]]
     g = om[om.w == w]
     return [(norm_pos(r.pos), clean_text(r.defn) if isinstance(r.defn, str) else "") for r in g.itertuples()]
 
@@ -46,8 +48,10 @@ def cmd_sample(a):
         ex = pd.read_excel(a.exclude)
         skip = {norm_apos(str(w)).strip().lower() for w in ex["words"]}
     nsen = om.groupby("w").size()
+    lex = json.load(open(a.lex, encoding="utf-8")) if a.lex else None
+    skip |= {norm_apos(x).strip().lower() for x in a.skip_words.split(",") if x.strip()}
     words = [w for w, g in pool.groupby("word")
-             if w not in skip and nsen.get(w, 0) >= 2 and len(g) >= a.min_pool]
+             if w not in skip and max(nsen.get(w, 0), len(lex.get(w, [])) if lex else 0) >= 2 and len(g) >= a.min_pool]
     os.makedirs(a.work, exist_ok=True)
     items = {}
     for w in sorted(words):
@@ -69,7 +73,7 @@ def cmd_sample(a):
                     pick.append(int(rng.choice(m)))
             g = g.iloc[pick].reset_index(drop=True)
             wins = [wins[i] for i in pick]
-        items[w] = {"senses": senses_of(om, w), "sentences": list(g.sentence), "windows": wins}
+        items[w] = {"senses": senses_of(om, w, lex), "sentences": list(g.sentence), "windows": wins}
     json.dump(items, open(f"{a.work}/items.json", "w", encoding="utf-8"), ensure_ascii=False)
     ws = list(items)
     batches = [ws[i:i + a.batch_size] for i in range(0, len(ws), a.batch_size)]
@@ -121,7 +125,9 @@ def main():
     s = sub.add_parser("sample")
     s.add_argument("--pool", default="wsd/data/pool.csv")
     s.add_argument("--omonim", default="omonimlar (5).xlsx")
-    s.add_argument("--exclude", default="dataset (1).xlsx", help="shu fayldagi so'zlar o'tkazib yuboriladi")
+    s.add_argument("--exclude", default="", help="shu fayldagi so'zlar o'tkazib yuboriladi")
+    s.add_argument("--lex", default="", help="senses.json: mavjud so'zlar uchun dataset ma'nolari")
+    s.add_argument("--skip_words", default="", help="vergul bilan ajratilgan so'zlar o'tkazib yuboriladi")
     s.add_argument("--per_word", type=int, default=12)
     s.add_argument("--min_pool", type=int, default=3)
     s.add_argument("--batch_size", type=int, default=25)

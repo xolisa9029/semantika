@@ -1,23 +1,23 @@
 {
- "raw_rows": 46459,
- "after_dropna": 46457,
+ "raw_rows": 47507,
+ "after_dropna": 47505,
  "dropped_exact_duplicates": 14061,
  "dropped_conflicting_labels": 438,
- "dropped_rare_sense_rows": 33,
- "dropped_single_sense_word_rows": 753,
+ "dropped_rare_sense_rows": 43,
+ "dropped_single_sense_word_rows": 1330,
  "target_not_found_in_context": 1690,
- "final_rows": 31172,
- "words": 293,
- "senses": 617,
+ "final_rows": 31633,
+ "words": 296,
+ "senses": 623,
  "split_sizes": {
-  "train": 25111,
+  "train": 25572,
   "test": 3038,
   "val": 3023
  },
  "senses_per_word": {
-  "2": 266,
+  "2": 269,
   "3": 23,
   "4": 4
  },
- "majority_baseline_acc": 0.5467412771560237
+ "majority_baseline_acc": 0.5460829493087558
 }
