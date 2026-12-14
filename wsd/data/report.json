@@ -1,21 +1,21 @@
 {
- "raw_rows": 47507,
- "after_dropna": 47505,
+ "raw_rows": 48835,
+ "after_dropna": 48833,
  "dropped_exact_duplicates": 14061,
  "dropped_conflicting_labels": 438,
- "dropped_rare_sense_rows": 43,
- "dropped_single_sense_word_rows": 1330,
+ "dropped_rare_sense_rows": 145,
+ "dropped_single_sense_word_rows": 2052,
  "target_not_found_in_context": 1690,
- "final_rows": 31633,
- "words": 296,
- "senses": 623,
+ "final_rows": 32137,
+ "words": 299,
+ "senses": 629,
  "split_sizes": {
-  "train": 25572,
+  "train": 26076,
   "test": 3038,
   "val": 3023
  },
  "senses_per_word": {
-  "2": 269,
+  "2": 272,
   "3": 23,
   "4": 4
  },

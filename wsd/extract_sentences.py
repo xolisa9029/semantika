@@ -1,7 +1,7 @@
 """Katta matn fayllaridan (qonun, qaror kabi hujjatlar) gaplarni ajratib, omonim so'z qatnashganlarini topadi.
 
     python wsd/extract_sentences.py --omonim "omonimlar (5).xlsx" --out wsd/data/pool_docs.csv FAYL1 FAYL2 ...
-Chiqish: word, sentence, form, source
+Chiqish: word, sentence, form, source, cyr (kirilldan o'girilgan bo'lsa True)
 """
 import argparse
 import os
@@ -13,16 +13,22 @@ import pandas as pd
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from textutil import clean_text, find_target, is_proper_name, norm_apos  # noqa: E402
+from translit import is_uzbek_cyrillic, to_latin  # noqa: E402
 
 CYR = re.compile(r"[Ѐ-ӿ]")
 SPLIT = re.compile(r"(?<=[.!?;])\s+(?=[A-ZА-ЯЎҚҒҲ\"“«(0-9])|\n+")
 
 
 def sentences(text):
+    """(gap, kirillmi) -- kirill gaplar faqat o'zbekcha bo'lsa (ў қ ғ ҳ bor) lotinga o'giriladi."""
     for part in SPLIT.split(text):
         s = clean_text(part)
-        if 25 <= len(s) <= 400 and not CYR.search(s):
-            yield s
+        if not 25 <= len(s) <= 400:
+            continue
+        if not CYR.search(s):
+            yield s, False
+        elif is_uzbek_cyrillic(s):
+            yield clean_text(to_latin(s)), True
 
 
 def main():
@@ -43,7 +49,7 @@ def main():
         raw = open(f, encoding="utf-8", errors="replace").read()
         cyr += len(CYR.findall(raw))
         src = os.path.basename(f).split("-", 1)[-1]
-        for s in sentences(raw):
+        for s, was_cyr in sentences(raw):
             total += 1
             key = re.sub(r"\W+", "", norm_apos(s).lower())
             if key in seen:
@@ -58,8 +64,8 @@ def main():
                     if r and not is_proper_name(s, r[0], r[1]) and r[2].lower().translate(str.maketrans("", "", "'")) \
                             and norm_apos(r[2]).lower().startswith(w[:max(3, len(w) - 3)]):
                         found.add(w)
-                        rows.append((w, s, r[2], src))
-    df = pd.DataFrame(rows, columns=["word", "sentence", "form", "source"])
+                        rows.append((w, s, r[2], src, was_cyr))
+    df = pd.DataFrame(rows, columns=["word", "sentence", "form", "source", "cyr"])
     df.to_csv(a.out, index=False)
     print(f"lotin gaplar: {total}, kirill harflar: {cyr}, omonim topilgan qatorlar: {len(df)}, so'z: {df.word.nunique()}")
     print(df.word.value_counts().head(25).to_dict())

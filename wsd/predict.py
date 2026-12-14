@@ -12,25 +12,20 @@ import torch
 
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
 from train import SenseModel, prepare, tokenize  # noqa: E402
-from textutil import norm_apos  # noqa: E402
+from textutil import find_target, is_proper_name  # noqa: E402
 from transformers import AutoTokenizer  # noqa: E402
 
 
 def find_homonyms(sentence, lex):
-    """Gapdagi token lug'atdagi so'zning o'zi yoki uning qo'shimchali shakli bo'lsa topiladi.
-    -moq bilan tugagan fe'llar uchun o'zak (-moq siz) olinadi. Eng uzun mos kelgan so'z tanlanadi."""
-    found = []
-    for m in re.finditer(r"[\w'`‘’ʻʼ-]+", sentence):
-        tok = norm_apos(m.group()).lower()
-        best = None
-        for w in lex:
-            stem = w[:-3] if w.endswith("moq") and len(w) > 6 else w
-            if tok == w or (tok.startswith(stem) and len(tok) - len(stem) <= 6 and len(stem) >= 3):
-                if best is None or len(stem) > len(best[1]):
-                    best = (w, stem)
-        if best:
-            found.append((m.group(), best[0], m.start()))
-    return found
+    """Gapdagi omonimlarni topadi (textutil.find_target: faqat so'z shakllanishidagi qo'shimchalar,
+    gap boshidan keyingi bosh harfli tokenlar -- atoqli ot -- hisobga olinmaydi)."""
+    found, seen = [], set()
+    for w in lex:
+        t = find_target(w, sentence)
+        if t and not is_proper_name(sentence, t[0], t[1]) and t[0] not in seen:
+            seen.add(t[0])
+            found.append((sentence[t[0]:t[1]], w, t[0]))
+    return sorted(found, key=lambda x: x[2])
 
 
 class Disambiguator:
