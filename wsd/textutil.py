@@ -45,7 +45,7 @@ def is_proper_name(sentence: str, start: int, end: int) -> bool:
     """Gap boshida bo'lmagan bosh harfli (yoki KATTA harfli) shakl odatda xususiy ism (Amin, Barak, AMR ...)."""
     tok = sentence[start:end]
     before = sentence[:start].strip(" «»\"“”'‘’([{…-–—")
-    if not before:  # gap boshi: bosh harf oddiy holat
+    if not before or before[-1] in ".!?;:":  # gap boshi (yoki oldingi gap tugagan): bosh harf oddiy holat
         return False
     return tok[:1].isupper()
 

@@ -518,12 +518,12 @@
   {
    "id": "bo'y#0",
    "pos": "ot",
-   "gloss": "Hid, is"
+   "gloss": "Uzunlik o‘lchovi."
   },
   {
    "id": "bo'y#1",
    "pos": "ot",
-   "gloss": "Uzunlik o‘lchovi."
+   "gloss": "Hid, is"
   }
  ],
  "bo'zchi": [
@@ -966,12 +966,12 @@
   {
    "id": "doira#0",
    "pos": "ot",
-   "gloss": "Dumaloq gardishga tarang qilib charm qoplab tayyorlangan cholg‘u asbobi, childirma"
+   "gloss": "Aylana. 1. Matematika termini. Markazidan bir xil uzoqlikdagi nuqtalarni birlashtiruvchi dumaloq chiziq. 2. Biror aylanma chek, maydonning ichkarisi. 3. Chegara, ramka. 4. Biror jihatdan o‘zaro bog‘lanishda bo‘lgan kishilar guruhi"
   },
   {
    "id": "doira#1",
    "pos": "ot",
-   "gloss": "Aylana. 1. Matematika termini. Markazidan bir xil uzoqlikdagi nuqtalarni birlashtiruvchi dumaloq chiziq. 2. Biror aylanma chek, maydonning ichkarisi. 3. Chegara, ramka. 4. Biror jihatdan o‘zaro bog‘lanishda bo‘lgan kishilar guruhi"
+   "gloss": "Dumaloq gardishga tarang qilib charm qoplab tayyorlangan cholg‘u asbobi, childirma"
   }
  ],
  "dovul": [
@@ -1008,6 +1008,18 @@
    "id": "efir#1",
    "pos": "ot",
    "gloss": "Qadimgi yunon mifologiyasida havoning eng yuqori shaffof qatlami (olov, yer, havodan tashqari, koinotni qoplab turuvchi beshinchi element – o‘ta nozik materiya)."
+  }
+ ],
+ "ekvivalent": [
+  {
+   "id": "ekvivalent#0",
+   "pos": "ot",
+   "gloss": "O‘z qiymati bilan boshqa bir narsani to‘liq qoplovchi, uning o‘rnini bosa oluvchi, qiymati jihatidan teng keluvchi narsa."
+  },
+  {
+   "id": "ekvivalent#1",
+   "pos": "sifat",
+   "gloss": "Qiymati teng, to‘liq o‘rinbosar"
   }
  ],
  "elchilik": [
@@ -1361,6 +1373,18 @@
    "gloss": "eskirgan. Farmonni yoki biror hodisani baland ovoz bilan e'lon qilish"
   }
  ],
+ "jild": [
+  {
+   "id": "jild#0",
+   "pos": "ot",
+   "gloss": "po‘st; teri. 1 Biror narsa ustidan kiydiriladigan, qoplab qo‘-yiladigan g‘ilof. 2 lgarigi vaqtlarda maktab bolalari portfel o‘rnida shlatgan xalta."
+  },
+  {
+   "id": "jild#1",
+   "pos": "ot",
+   "gloss": "muqova. Ko‘p qismli badiiy yoki lmiy asarning har bir nashr qilingan qismi; tom."
+  }
+ ],
  "jin": [
   {
    "id": "jin#0",
@@ -1438,6 +1462,18 @@
    "gloss": "Yon bag‘ir, nishablik. Daryo, tog‘larga suv o‘yib ketgan chuqur joy"
   }
  ],
+ "kapital": [
+  {
+   "id": "kapital#0",
+   "pos": "ot",
+   "gloss": "ekonomika termini. Kapitalistik jamiyatda yollanma mehnatni ekspluatasiya qilish asosida qo‘shimcha qiymat olishga xizmat qiladigan qiymatlar majmuasi."
+  },
+  {
+   "id": "kapital#1",
+   "pos": "sifat",
+   "gloss": "Katta, salmoqli, ko‘p kuch va mablag‘ talab qiladigan"
+  }
+ ],
  "karam": [
   {
    "id": "karam#0",
@@ -1490,12 +1526,12 @@
   {
    "id": "kindik#0",
    "pos": "ot",
-   "gloss": "Dor arqonlari tutib turuvchi xodalarning kesishgan joyi"
+   "gloss": "Qorindagi bolani ona tanasi bilan birlashtiruvchi, bolani oziqa moddalari bilan ta'minlovchi, chaqaloq tug‘ilganda kesiladigan ichak; shuning o‘rni (chuqurcha)."
   },
   {
    "id": "kindik#1",
    "pos": "ot",
-   "gloss": "Qorindagi bolani ona tanasi bilan birlashtiruvchi, bolani oziqa moddalari bilan ta'minlovchi, chaqaloq tug‘ilganda kesiladigan ichak; shuning o‘rni (chuqurcha)."
+   "gloss": "Dor arqonlari tutib turuvchi xodalarning kesishgan joyi"
   }
  ],
  "klassik": [
@@ -1929,13 +1965,13 @@
  "o'tin": [
   {
    "id": "o'tin#0",
-   "pos": "fe'l",
-   "gloss": "Avf etishni, kechirishni iltimos qilmoq"
+   "pos": "ot",
+   "gloss": "Qirqib, yorib, yoqish uchun moslangan yog‘och"
   },
   {
    "id": "o'tin#1",
-   "pos": "ot",
-   "gloss": "Qirqib, yorib, yoqish uchun moslangan yog‘och"
+   "pos": "fe'l",
+   "gloss": "Avf etishni, kechirishni iltimos qilmoq"
   }
  ],
  "og'iz": [
@@ -1954,12 +1990,12 @@
   {
    "id": "olmos#0",
    "pos": "ot",
-   "gloss": "botanika termini. Zaharli, sariq gulli yovvoyi o‘t (ayiqtovonning bir turi)."
+   "gloss": "Tovlanuvchan qattiq qimmatbaho mineral tosh (ishlov berilgani bril'yant deb yuritiladi)."
   },
   {
    "id": "olmos#1",
    "pos": "ot",
-   "gloss": "Tovlanuvchan qattiq qimmatbaho mineral tosh (ishlov berilgani bril'yant deb yuritiladi)."
+   "gloss": "botanika termini. Zaharli, sariq gulli yovvoyi o‘t (ayiqtovonning bir turi)."
   }
  ],
  "ombor": [
@@ -1977,13 +2013,13 @@
  "oqibat": [
   {
    "id": "oqibat#0",
-   "pos": "ravish",
-   "gloss": "Hamma narsa (voqea yoki harakat-lar) bo‘lib o‘tgandan keyin, oxiri, nati-jada, oxir-pirovardida, nihoyat."
+   "pos": "ot",
+   "gloss": "1.Natija, yakun, samara; iz, asar; ergashish, ta’qib qilish. Qadrdonlik, do‘stlik tuyg‘usi, mehr, muhabbat va shundan kelib chiqadigan yaxshi munosabat; muruvvat.2. Oxirgi yakun, natija."
   },
   {
    "id": "oqibat#1",
-   "pos": "ot",
-   "gloss": "1.Natija, yakun, samara; iz, asar; ergashish, ta’qib qilish. Qadrdonlik, do‘stlik tuyg‘usi, mehr, muhabbat va shundan kelib chiqadigan yaxshi munosabat; muruvvat.2. Oxirgi yakun, natija."
+   "pos": "ravish",
+   "gloss": "Hamma narsa (voqea yoki harakat-lar) bo‘lib o‘tgandan keyin, oxiri, nati-jada, oxir-pirovardida, nihoyat."
   }
  ],
  "ota": [
@@ -2470,13 +2506,13 @@
  "qop": [
   {
    "id": "qop#0",
-   "pos": "fe'l",
-   "gloss": "Tishlamoq (itga nisbatan)"
+   "pos": "ot",
+   "gloss": "Mayda, sochiluvchan narsalarni saqlash, tashish uchun matodan tikib tayyorlangan, xaltadan katta, qanordan kichik buyum"
   },
   {
    "id": "qop#1",
-   "pos": "ot",
-   "gloss": "Mayda, sochiluvchan narsalarni saqlash, tashish uchun matodan tikib tayyorlangan, xaltadan katta, qanordan kichik buyum"
+   "pos": "fe'l",
+   "gloss": "Tishlamoq (itga nisbatan)"
   }
  ],
  "qor": [
@@ -2794,13 +2830,13 @@
  "shart": [
   {
    "id": "shart#0",
-   "pos": "ot",
-   "gloss": "Bajarilishi, qabul qilinishi lozim deb belgilangan talab."
+   "pos": "predikativ so'z",
+   "gloss": "Zarur, lozim."
   },
   {
    "id": "shart#1",
-   "pos": "predikativ so'z",
-   "gloss": "Zarur, lozim."
+   "pos": "ot",
+   "gloss": "Bajarilishi, qabul qilinishi lozim deb belgilangan talab."
   }
  ],
  "shashka": [
@@ -2927,12 +2963,12 @@
   {
    "id": "sim#0",
    "pos": "ot",
-   "gloss": "eskirgan. Kumush."
+   "gloss": "Metalldan tayyorlanadigan ipsimon buyum"
   },
   {
    "id": "sim#1",
    "pos": "ot",
-   "gloss": "Metalldan tayyorlanadigan ipsimon buyum"
+   "gloss": "eskirgan. Kumush."
   }
  ],
  "sinf": [
@@ -3344,13 +3380,13 @@
  "tut": [
   {
    "id": "tut#0",
-   "pos": "fe'l",
-   "gloss": "Ushlamoq"
+   "pos": "ot",
+   "gloss": "Bargi ipak qurtiga ovqat bo‘ladigan daraxt, shu daraxt mevasi"
   },
   {
    "id": "tut#1",
-   "pos": "ot",
-   "gloss": "Bargi ipak qurtiga ovqat bo‘ladigan daraxt, shu daraxt mevasi"
+   "pos": "fe'l",
+   "gloss": "Ushlamoq"
   }
  ],
  "tutash": [
@@ -3500,13 +3536,13 @@
  "xor": [
   {
    "id": "xor#0",
-   "pos": "sifat",
-   "gloss": "haqir; bechora, bad-baxt. 1 Bee’tibor; kamsitilgan, tahqirlangan.2 Nochor ahvolga tushgan; g‘oyat qashshoq. 3 Beqadr, qimmati tushgan."
+   "pos": "ot",
+   "gloss": "davra o‘yin qo‘shi-g‘i 1 Vokal ashulalarni birgalikda ijro etuvchi, 12 kishidan ortiq bo‘lgan ashu-lachilar jamoasi. 2. Shunday jamoa ijrosi uchun yozilgan ko‘p ovozli musiqa asari."
   },
   {
    "id": "xor#1",
-   "pos": "ot",
-   "gloss": "davra o‘yin qo‘shi-g‘i 1 Vokal ashulalarni birgalikda ijro etuvchi, 12 kishidan ortiq bo‘lgan ashu-lachilar jamoasi. 2. Shunday jamoa ijrosi uchun yozilgan ko‘p ovozli musiqa asari."
+   "pos": "sifat",
+   "gloss": "haqir; bechora, bad-baxt. 1 Bee’tibor; kamsitilgan, tahqirlangan.2 Nochor ahvolga tushgan; g‘oyat qashshoq. 3 Beqadr, qimmati tushgan."
   }
  ],
  "xrom": [

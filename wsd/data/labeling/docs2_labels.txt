@@ -1,0 +1,367 @@
+ado | 1 1 1 1 1 1 1 1
+agregat | 0 0 0 0 0 0 0
+agrotexnik | 2
+aralash | 1 1 1 1 1 1 1 1
+balli | 1 1 1
+baravariga | 0
+bayt | 1
+begona | 1 1 1 1 1 1 1 1
+bek | 0 0
+bel | 1 1 1 1
+ber | 0
+bo'l | 0 0 0 0 0 0 0 0
+bo'lak | 1 1 1
+bo'y | 2 2 0 2 2 0 0 0
+bog'liq | 2 2 2 2 2 2 2 2
+boks | 1
+bosma | 2 2 2 2 2 2 2 2
+burishmoq | 0
+chakka | 1
+chang | 1 1 1 1 1 1 1 1
+chekka | 1 1 1 1 1 1 1 1
+chipta | 2 2 2 2 2 2 2
+chog' | 1 1 1 1 1 1 1 1
+daf | 2 2 2 2 2 2 2 2
+daha | 1
+damba | 1
+dasta | 1 1 1 1 1
+dastak | 1
+didaktik | 1 1 1
+dinamik | 1
+do'st | 1
+don | 1
+dovon | 1 1 1 1 1 1 1
+efir | 0 0 0 0 0 0 0 0
+ekvivalent | 2 2 2 1 1 1 1
+elektrik | 1 1
+elektromexanik | 1 1
+elektrotexnik | 2 2
+ellik | 1 1 1 1 1 1 1 1
+emissiya | 1 1
+energetik | 0 0 1 0 2 1 0 1
+etik | 2 2
+etiket | 1 1
+fen | 1
+ferma | 1
+fizik | 2 2 2 2 2 2 2 2
+fon | 1
+gamma | 2 2 2 2
+gap | 1 1 1 1 1
+gazli | 2 2 2 2 2 2 2 2
+general | 1 1 1 1 1 1 1 1
+genetik | 2 2
+gidrotexnik | 2
+grafika | 1
+grif | 2
+gullamoq | 0 0 0 0 0 1 0 1
+had | 1 1 1
+ham | 2 2 2 2 2 1 2 2
+iborat | 1 1 1 1 1 1 1 1
+ideal | 2 2 2 2
+ilmoq | 2
+integral | 2 2
+istak | 1 1 1 1 1
+jabr | 1 1 1 1 1
+jar | 0
+jild | 1 1 2 1 2 2 1 1
+jo'nashmoq | 0 0 0 0
+joysiz | 1
+kamar | 1
+kech | 2 0 0 1 1 0 2 0
+kindik | 2
+kino | 1 1 1 1 1 1 1 1
+ko'r | 1 1
+ko'ra | 3 3 3 3 3 3 3 3
+kollektiv | 2 1 2 2 2 2 2 1
+konditer | 2
+kub | 1 1
+langar | 1 1 1 1 1 1 1 1
+liga | 1 1 1 1 1
+logistika | 2 2 2 2 2 2 2 2
+lotok | 2 2 2 2 2 2 2 2
+loyqa | 3
+lozim | 1 1 1 1 1 1 1 1
+mahal | 1 1
+marka | 0 0 0 1 1 1 1 1
+marsh | 1
+maska | 0
+mehr | 1 1 1 1 1 1 1 1
+mijoz | 1 1 1 1 1 1 1 1
+mineral | 1 1 1 1 1 1 1 1
+moda | 2 2 2 2 2 2 2
+mushak | 1
+nafas | 1 1 1 1 1 1 1 1
+navro'z | 1
+nayza | 1 1
+nominal | 1 1 1 1 1
+nota | 1 2
+nozik | 1
+o'ra | 2
+o'rim | 1 1 1
+o't | 4 3 3 2 3 3 3 4
+o'ta | 1 1 1 1 0 1 1 1
+o'tin | 2
+obida | 2 2 2 2 2
+og'iz | 1 1 1
+olmos | 2 2
+ombir | 1 1
+oqibatsiz | 2 2
+oqsil | 1
+ora | 1 1 1 1 1 1 1 1
+orden | 1 1 1 1 1
+organik | 1 1 1
+original | 2
+orqali | 1 1 1 1 1 1 1 1
+ortiq | 1 1 1 1 1 1 1 1
+osh | 0
+oshiq | 0 2 2 2
+oshlamoq | 1 1
+oyoq | 1 1 1 1 1 1 1 1
+panja | 1
+parcha | 1 1 1 1 1 1 1 1
+parda | 1 1 1 1 1 0 0
+passiv | 2
+pay | 1 1 1 1
+perpendikulyar | 2 2
+pishmoq | 0 1 0
+pog'ona | 1 1 1 1 1 1 1 1
+pok | 2
+polis | 2 2 2 2 2
+port | 1 1 1 1 1 1 1 1
+potensial | 1 1 1 1 1
+prokat | 2 2 2 2 2 2 2 2
+qalay | 1
+qat | 0
+qavs | 1 1 1 1 1 1 1 1
+qirq | 1 1 1 1 1 1 1 1
+qo'sh | 2 0 0 0 0 0 0 2
+qo'y | 1 1 1
+qon | 1 1 1 1 1 1 1 1
+qop | 2 2 2 2 2
+qor | 1 1 1 1 1 1 1 1
+qovoq | 2
+qozon | 1 1 1 1 1
+quloq | 1
+qum | 1 1 1 1 1 1 1
+qurt | 1
+quymoq | 1
+radikal | 3 3 3
+rang | 1 1 1 1 1 1 1 1
+ravon | 1 1
+reaksiya | 1
+reaktiv | 1 1 1
+registr | 1 1 1 1 1 1 1 1
+reyd | 2 2 2 2 1 2 2 2
+rukn | 1 1
+rux | 0
+salat | 1
+san | 0 0 0 0 0
+sarf | 1 1 1 1 1 1 1 1
+sari | 1 1
+saroy | 2 2 2
+shag'al | 1 1 1 1
+shaharcha | 1 1 1 1 1 1 1 1
+sharq | 1
+shashka | 1 1
+shay | 1 1 1 1 1 1 1 1
+shilliq | 1 1
+shol | 0 0 0
+shoxlamoq | 0
+shoxli | 2 2 0
+sim | 2 2 2 2 2 0 2 2
+so'ymoq | 1
+sochiq | 1
+sog' | 0 2
+sovet | 1
+tabaqa | 1 1
+taktik | 2 2 2 2 2 2 2 2
+tana | 1 1 1 1 1
+tarh | 2 2
+tark | 1 1 1 1 1 1 1 1
+taxta | 1 1 1 1 1
+tender | 2 2 2 2 2 2 2 2
+ter | 0 0 0 0 0 0 0 0
+teri | 1 1 1 1 1 1 1 1
+termit | 1 1 1 1 1 1 1
+tik | 2 2 2 2 2 2 2 2
+tir | 1 1 1 1 1 1 1
+tirsak | 2
+tish | 1 1 1 1
+titul | 1
+to'p | 1 1
+to'q | 0 0
+to'qishmoq | 0 0 0 0 0 0 0
+to'r | 1 1 1 1 1 0 1 1
+to'y | 1
+tok | 2 2 0 0 2 2 2 1
+tom | 1 1 1
+tomoq | 2
+tong | 1
+toq | 2 2
+tos | 0
+toshli | 1
+tovon | 1 1 1 1 1 1 1 1
+tropik | 1
+tufayli | 1 1 1 1 1 1 1 1
+tush | 0
+tut | 2
+tutash | 1 1 1 1 1 1 1 1
+tutinmoq | 2 2 2 2 2 2 2
+tutuq | 1
+uch | 2 2 2 2 2 2 2 2
+ulashmoq | 1 1 1 1 1 1 1 1
+unli | 1 2 2
+uran | 2 2 2 2
+ustunlik | 2 2 2
+uzel | 1 1 1 1 1 1 1 1
+varaqlamoq | 0 0 0 0
+vertikal | 2 2 2 2 2 2 2 2
+xayr | 1 1 1
+ximik | 2
+xor | 2 2 2 2
+yara | 1
+yem | 1 1 1
+yetti | 1 1 1 1 1 1 1 1
+yigirma | 1 1 1 1 1 1 1 1
+yog' | 1 1 1 1 1 1 1 1
+yoqut | 1
+yor | 0
+yoshli | 2 2 2 2 2 2 2
+yoy | 0 0
+agentlik | 2 2 2 2 2
+akademik | 1 1 1 1 1
+aks | 1 0 1 1 1
+aksiya | 2 2 2 2 2
+alomat | 1 1 1 1 1
+arz | 1 1
+asar | 2 2 2 2 2
+band | 0 0 0 0 0
+bandlik | 2 2 2 2 2
+bank | 1 1 1 1 1
+birlik | 2 3 3 2 2
+blok | 2 2 1 1 2
+bo'la | 0 0
+bo'linmoq | 0 0 0 0 0
+bo'sh | 1 1 1 1 1
+bo'yin | 0 0 0
+bog' | 1 1 1 1 1
+bora | 0 0 0 0 0
+bosh | 2 2 1 2 2
+boshliq | 1 1 1 1 1
+burch | 1 1 1 1 1
+but | 1 1 1 1 1
+buyurmoq | 0 0 0 0 0
+chakmoq | 0
+chalmoq | 0 0 1 1 0
+chaqmoq | 0 0 0 0 0
+chekmoq | 0 0 0 0 0
+chop | 0 0 0 0 0
+chora | 1 1 1 1 1
+chuqur | 1 1 1 1 1
+davlat | 1 1 1 1 1
+davra | 1 1 1 1 1
+devon | 1 1 1 1 1
+doira | 0 0 2 0 0
+dor | 0 0 0 0 0
+dunyo | 1 1 1 1 1
+ekipaj | 2 2 2 2 2
+elektron | 3 3 3 3 3
+farq | 1 1
+fraksiya | 0 0
+gaz | 1 1 1 1 1
+grafik | 0 0 0 2 0
+hal | 2 2 2 2 2
+havo | 1 1 1 1 1
+hayot | 1 1 1 1 1
+huzur | 2 2 2 2 2
+ich | 1 1 1 1 1
+idish | 1 1 1 1 1
+irq | 1 1 1
+ish | 1 1 1 1 1
+issiq | 1
+jin | 0 0 0 0
+joy | 1 1 1 1 1
+kadr | 1 1 1 1 1
+kapital | 2 1 1 1 1
+karta | 0 0 0 0 0
+kasal | 1 1
+kechmoq | 0 0 0 0 0
+kengash | 2 2 2 2 2
+kir | 3
+kiy | 0 0 0 0 0
+ko'cha | 1 1 1 1 1
+kun | 1 1 1 1 1
+kurash | 2 0 0 2 2
+kurs | 0 0 0 0 0
+kuzamoq | 0 0 0 0 0
+mansab | 1 1 1 1 1
+maqom | 2 2 2 2 1
+martaba | 1 1 1 1 1
+mashq | 1 1 1 1 1
+may | 0 0 0 0 0
+mexanik | 2 2 1 1 2
+modda | 2 2 2 2 2
+muhit | 1 1 1 1 1
+normativ | 2 1 2 2 2
+o'ng | 0 0 0 0 0
+o'q | 1 1 2 1 2
+o'r | 0 0 0 0 0
+o'rta | 2 2 2 2 2
+o'tamoq | 2 0 2 2 2
+ochiq | 1 1 1 1 1
+ombor | 1 1 1 1 1
+omil | 1 1 1 1 1
+ong | 1
+oqibat | 2 2 2 2 2
+organ | 0 0 0 0 0
+ota | 1 1 1 1 1
+ovqat | 1 1 1 1 1
+oxir | 1 1 1 1 1
+oylik | 1 1 1 1 1
+palata | 1 1 1 1 1
+partiya | 1 1 1 1 1
+pol | 2 2 2
+portal | 3 3 3 3 3
+pul | 1 1 1 1 1
+qo'shmoq | 0 0 0 0 1
+qochmoq | 1 1
+qonun | 1 1 1 1 1
+rasm | 1 1 2 2 1
+razryad | 1 1
+ruh | 1 1 1 1 1
+safar | 1 1 1 1 1
+sana | 1 1 1 1 1
+savdo | 1 1 1 1 1
+shart | 2 2 2 2 1
+shtat | 2 2 2 2 2
+sinf | 2 2 1 1 2
+soliq | 1 1 1 1 1
+son | 1 1 1 1 1
+sovuq | 1 1 1 1
+standart | 1 1 1 1 1
+statistik | 2 2 2 2
+statsionar | 2 2 2 2 0
+stavka | 1 1 1
+sud | 1 1 1 1 1
+surishtirmoq | 0 0 0 0 0
+ta'til | 0 0 0 0 0
+tan | 0 0 0 0 0
+texnik | 2 2 2 2 2
+til | 0 0 0 0 0
+tiz | 0 0 0 0 0
+to'la | 1 1 1
+to'smoq | 0 0 1 0 0
+topishmoq | 0 0 0 0 0
+tuman | 3 3 3 3 3
+tur | 1 1 1 1 1
+tutashmoq | 2 2 2 2 2
+ustun | 1 1 1 1 1
+vaj | 1 1
+video | 0 0 0 0 0
+xol | 0 0 0 0 0
+yig'im | 1 0 1 1 1
+yo'sin | 1
+yon | 1 1 1 1 1
+yopiq | 1 1 1 1 1
+yosh | 2 0 0 0 0
+yuz | 1 2 0 2 2
